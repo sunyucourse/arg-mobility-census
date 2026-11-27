@@ -1,0 +1,29 @@
+{
+ "created_utc": "2026-11-06T04:29:13.506777+00:00",
+ "shard": {
+  "source": "D1a pilot-5000 (PCG64 seed 23201 from 199,923 representatives)",
+  "n_genomes": 2000,
+  "seed": 23202,
+  "rng": "PCG64, choice without replacement, sorted index",
+  "fraction_of_representatives": 0.010003851482820887,
+  "sequence_form": "D1a tool-input form (<=1 terminal stop symbol removed per protein; headers normalized to D1A_<genome>_<ordinal>). Cost drivers (sequence count, total letters) are unaffected; full build will use raw archive sequences with native headers.",
+  "genomes_requested": 2000,
+  "genomes_found": 2000,
+  "missing": [],
+  "proteins": 5630412,
+  "letters": 1779339507,
+  "fasta_bytes": 1976403927,
+  "official_proteins_for_shard_genomes": 5630412
+ },
+ "queries": {
+  "source": "CARD 4.0.2 protein_fasta_protein_homolog_model.fasta records of the 33 CARD-coverable groups (frozen v2 mapping)",
+  "n": 100,
+  "seed": 23203,
+  "rng": "PCG64, choice without replacement, sorted index",
+  "groups_represented": 16,
+  "queries_requested": 100,
+  "queries_written": 100,
+  "query_letters": 30422,
+  "fasta_bytes": 37402
+ }
+}

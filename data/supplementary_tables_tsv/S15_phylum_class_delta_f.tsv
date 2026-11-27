@@ -1,0 +1,192 @@
+Table S15 | Phylum- and class-resolved mobile-context coupling (registered estimand recomputed within major taxa; eligibility: >=8 families with evaluable hits on both habitat arms). Block 1: group verdicts — median per-family delta_f (site caliber, +/-10 kb, registered indicator), 95% family-block bootstrap interval (9,999 resamples, seed 20261115), sign counts, exact sign-test p, label-permutation p (9,999 permutations, seed 20261116). Block 2: per-family values within each group.												
+												
+Block 1 | Group verdicts												
+group_level	group	n_families	median_delta	ci_lo	ci_hi	n_pos	n_neg	n_zero	binom_p	perm_obs_median	perm_p	perm_n_eligible
+phylum	Actinomycetota	12	0.470939	0.094194	0.773522	9	1	2	0.021484	0.470939	0.0017	12
+phylum	Bacillota	31	0.205415	0.034599	0.507003	22	9	0	0.029449	0.205415	0.0024	31
+phylum	Bacteroidota	11	0	-0.300748	0.288889	5	4	2	1	0	0.6645	11
+phylum	Pseudomonadota	41	0	0	0	14	7	20	0.189247	0	0.9852	41
+class	Pseudomonadota:Gammaproteobacteria	41	0	0	0	14	7	20	0.189247	0	0.9895	41
+class	Bacillota:Bacilli	29	0.345588	0.157978	0.625	22	7	0	0.00813	0.345588	0.0003	29
+class	Bacillota:Clostridia	13	0.321053	0.055594	0.5	11	2	0	0.022461	0.321053	0.0049	13
+												
+Block 2 | Per-family delta_f within group												
+lineage	family	n_qualified_cells	delta_site	delta_unit	host_pos	host_n	env_pos	env_n	n_host_genera	n_env_genera	group_level	group
+gram_positive	AAC(3)	2	0.888545	0.821429	19	19	20	182	3	7	phylum	Actinomycetota
+gram_positive	AAC(6')	1	0.708333	0.847826	10	10	14	48	2	2	phylum	Actinomycetota
+gram_positive	ANT(3'')	1	0	0	106	106	62	62	3	2	phylum	Actinomycetota
+gram_positive	ANT(6)	1	-1	-1	0	1	5	5	1	1	phylum	Actinomycetota
+gram_positive	APH(3'')	2	0.83871	0.71	48	48	10	39	2	2	phylum	Actinomycetota
+gram_positive	APH(3')	2	0.344233	0.229872	103	105	60	89	4	1	phylum	Actinomycetota
+gram_positive	APH(6)	2	0.842105	0.798851	90	90	12	41	2	3	phylum	Actinomycetota
+gram_positive	Erm-like 23S rRNA methyltransferase	2	0.656641	0.523284	61	92	13	148	15	5	phylum	Actinomycetota
+gram_positive	glycopeptide resistance gene cluster;vanR	2	0.188388	0.190734	4	29	234	2527	11	181	phylum	Actinomycetota
+gram_positive	major facilitator superfamily (MFS) antibiotic efflux pump	2	0.597645	0.615061	120	136	77	282	9	23	phylum	Actinomycetota
+gram_positive	sulfonamide resistant sul	1	0	0	312	312	170	170	5	4	phylum	Actinomycetota
+gram_positive	tetracycline-resistant ribosomal protection protein	2	0.318506	0.300665	582	1838	2	47	30	1	phylum	Actinomycetota
+gram_positive	AAC(2')	1	0.5	0.5	1	2	0	5	2	1	phylum	Bacillota
+gram_positive	AAC(6')	1	0.8	0.5	8	10	0	8	2	1	phylum	Bacillota
+gram_positive	ANT(4')	1	0.888889	0.75	1	1	1	9	1	4	phylum	Bacillota
+gram_positive	ANT(6)	2	0.507003	0.216464	228	317	5	15	81	3	phylum	Bacillota
+gram_positive	ANT(9)	1	1	1	2	2	0	2	1	1	phylum	Bacillota
+gram_positive	APH(2'')	1	-0.684211	-0.6	6	19	3	3	5	1	phylum	Bacillota
+gram_positive	ATP-binding cassette (ABC) antibiotic efflux pump	2	0.164835	0.170333	90	654	2	64	11	10	phylum	Bacillota
+gram_positive	Cfr-like 23S rRNA methyltransferase	2	0.034599	0.029252	30	192	31	232	104	27	phylum	Bacillota
+gram_positive	Erm-like 23S rRNA methyltransferase	2	0.237889	0.096895	161	239	8	25	80	13	phylum	Bacillota
+gram_positive	Miscellaneous ABC-F subfamily ATP-binding cassette ribosomal protection proteins	2	0.912033	0.428571	231	246	1	15	7	1	phylum	Bacillota
+gram_positive	TlrA-like 23S rRNA methyltransferase	2	-0.185119	0.011982	41	350	2	6	2	5	phylum	Bacillota
+gram_positive	Van ligase;glycopeptide resistance gene cluster	2	-0.270814	-0.204448	8	34	11	30	26	14	phylum	Bacillota
+gram_positive	chloramphenicol acetyltransferase (CAT)	2	0.545507	0.542619	18	35	7	56	12	14	phylum	Bacillota
+gram_positive	fosfomycin thiol transferase	2	0.025684	0.183713	3	20	57	373	8	38	phylum	Bacillota
+gram_positive	glycopeptide resistance gene cluster;vanH	2	-0.338889	-0.222222	4	15	7	11	13	6	phylum	Bacillota
+gram_positive	glycopeptide resistance gene cluster;vanR	2	-0.117518	-0.090317	18	115	31	137	66	49	phylum	Bacillota
+gram_positive	glycopeptide resistance gene cluster;vanS	2	-0.132849	-0.101151	7	29	15	50	20	17	phylum	Bacillota
+gram_positive	glycopeptide resistance gene cluster;vanW	1	0.666667	0.666667	2	3	0	3	3	1	phylum	Bacillota
+gram_positive	glycopeptide resistance gene cluster;vanX	2	-0.302476	-0.260354	7	30	15	34	27	12	phylum	Bacillota
+gram_positive	glycopeptide resistance gene cluster;vanY	2	0.075	0.075	4	9	3	10	7	7	phylum	Bacillota
+gram_positive	glycopeptide resistance gene cluster;vanZ	2	0.541667	0.510417	2	2	6	14	2	9	phylum	Bacillota
+gram_positive	lincosamide nucleotidyltransferase (LNU)	2	0.610722	0.451387	100	120	7	23	78	9	phylum	Bacillota
+gram_positive	lsa-type ABC-F protein	2	0.053219	0.132122	17	54	23	133	29	36	phylum	Bacillota
+gram_positive	macrolide phosphotransferase (MPH)	2	0.494544	0.421212	9	13	8	55	4	13	phylum	Bacillota
+gram_positive	major facilitator superfamily (MFS) antibiotic efflux pump	2	0.205415	0.249579	217	767	82	775	80	56	phylum	Bacillota
+gram_positive	msr-type ABC-F protein	2	0.612935	0.428339	167	234	4	26	29	16	phylum	Bacillota
+gram_positive	small multidrug resistance (SMR) antibiotic efflux pump	1	0.25	0.25	1	4	0	34	1	1	phylum	Bacillota
+gram_positive	streptogramin vat acetyltransferase	2	0.073684	0.059722	2	18	2	24	11	11	phylum	Bacillota
+gram_positive	streptothricin acetyltransferase (SAT)	2	0.728571	0.725794	28	30	3	18	27	1	phylum	Bacillota
+gram_positive	tetracycline-resistant ribosomal protection protein	2	-0.414072	-0.366919	5403	9685	82	86	235	8	phylum	Bacillota
+gram_positive	trimethoprim resistant dihydrofolate reductase dfr	2	-0.073273	-0.060957	17	82	42	102	22	14	phylum	Bacillota
+gram_negative	ANT(6)	2	0.141026	0.085417	7	10	6	14	8	6	phylum	Bacteroidota
+gram_negative	Erm-like 23S rRNA methyltransferase	2	0.288889	0.324438	57	69	9	21	14	8	phylum	Bacteroidota
+gram_negative	OXA beta-lactamase without subfamily	1	-0.066667	-0.152381	10	12	18	20	5	3	phylum	Bacteroidota
+gram_negative	lincosamide nucleotidyltransferase (LNU)	2	0	-0.03125	2	3	6	10	3	6	phylum	Bacteroidota
+gram_negative	macrolide esterase	1	0.268519	0.254274	6	8	13	27	8	9	phylum	Bacteroidota
+gram_negative	macrolide phosphotransferase (MPH)	1	-1	-1	0	1	2	2	1	2	phylum	Bacteroidota
+gram_negative	major facilitator superfamily (MFS) antibiotic efflux pump	2	-0.300748	-0.446646	33	59	86	120	14	4	phylum	Bacteroidota
+gram_negative	sulfonamide resistant sul	1	0	0	40	40	260	260	1	8	phylum	Bacteroidota
+gram_negative	tetracycline inactivation enzyme	1	0.540541	0.609859	133	133	136	296	6	5	phylum	Bacteroidota
+gram_negative	tetracycline-resistant ribosomal protection protein	2	-0.447695	-0.424802	249	719	15	21	29	6	phylum	Bacteroidota
+gram_negative	trimethoprim resistant dihydrofolate reductase dfr	1	1	1	22	22	0	4	1	2	phylum	Bacteroidota
+gram_negative	AAC(3)	2	0.12375	0.427083	85	85	60	66	6	10	phylum	Pseudomonadota
+gram_negative	AAC(6')	2	0.023936	0.061364	140	140	320	329	3	13	phylum	Pseudomonadota
+gram_negative	AAC(6');AAC(6')-Ib-cr	2	0	0	80	80	146	146	3	10	phylum	Pseudomonadota
+gram_negative	ANT(2'')	1	0	0	80	80	140	140	2	1	phylum	Pseudomonadota
+gram_negative	ANT(3'')	1	0.001751	0.038462	439	439	1140	1142	6	26	phylum	Pseudomonadota
+gram_negative	APH(3'')	2	0.022727	0.025	54	54	180	186	6	17	phylum	Pseudomonadota
+gram_negative	APH(3')	2	0.072165	0.102837	92	92	84	98	6	6	phylum	Pseudomonadota
+gram_negative	APH(6)	2	0.036928	0.1125	48	48	238	248	6	24	phylum	Pseudomonadota
+gram_negative	ATP-binding cassette (ABC) antibiotic efflux pump	2	0.144917	0.087857	28	194	31	702	13	23	phylum	Pseudomonadota
+gram_negative	CARB beta-lactamase	1	0.89357	0.471897	24	24	48	451	1	2	phylum	Pseudomonadota
+gram_negative	Erm-like 23S rRNA methyltransferase	1	0	0	1	1	7	7	1	3	phylum	Pseudomonadota
+gram_negative	FONA beta-lactamase	1	0	0	0	38	0	5	1	1	phylum	Pseudomonadota
+gram_negative	GES beta-lactamase	1	0	0	87	87	87	87	1	1	phylum	Pseudomonadota
+gram_negative	IMP beta-lactamase	1	0	0	329	329	528	528	1	2	phylum	Pseudomonadota
+gram_negative	KPC beta-lactamase	1	0	0	271	271	813	813	1	2	phylum	Pseudomonadota
+gram_negative	MCR phosphoethanolamine transferase	1	-0.294127	0.076618	11	255	286	848	2	4	phylum	Pseudomonadota
+gram_negative	NDM beta-lactamase	1	0	0	192	192	96	96	1	1	phylum	Pseudomonadota
+gram_negative	OXA beta-lactamase without subfamily	2	0.567865	0.243607	18	44	63	485	5	16	phylum	Pseudomonadota
+gram_negative	OXA-1-like beta-lactamase	2	0	0	60	60	100	100	2	5	phylum	Pseudomonadota
+gram_negative	OXA-10-like beta-lactamase	1	0	0	270	270	171	171	1	2	phylum	Pseudomonadota
+gram_negative	OXA-114-like beta-lactamase	1	-0.333333	-0.333333	0	66	33	99	2	1	phylum	Pseudomonadota
+gram_negative	OXA-2-like beta-lactamase	1	0	0	46	46	184	184	1	3	phylum	Pseudomonadota
+gram_negative	OXA-364-like beta-lactamase	1	-0.333333	-0.333333	0	16	8	24	2	1	phylum	Pseudomonadota
+gram_negative	OXA-46-like beta-lactamase	1	0	0	10	10	40	40	1	3	phylum	Pseudomonadota
+gram_negative	OXA-5-like beta-lactamase	1	0	0	12	12	8	8	1	2	phylum	Pseudomonadota
+gram_negative	TEM beta-lactamase	2	-0.18167	-0.125	3910	5472	1173	1173	9	3	phylum	Pseudomonadota
+gram_negative	chloramphenicol acetyltransferase (CAT)	2	0.263902	0.329444	70	80	143	250	7	27	phylum	Pseudomonadota
+gram_negative	fosC phosphotransferase family	1	0	0	2	2	6	6	1	2	phylum	Pseudomonadota
+gram_negative	fosfomycin thiol transferase	2	-0.35	-0.409524	9	31	12	24	1	8	phylum	Pseudomonadota
+gram_negative	lincosamide nucleotidyltransferase (LNU)	1	0	0	2	2	2	2	1	1	phylum	Pseudomonadota
+gram_negative	macrolide esterase	1	0	0	15	15	6	6	4	3	phylum	Pseudomonadota
+gram_negative	macrolide phosphotransferase (MPH)	2	0	0	9	9	19	19	3	9	phylum	Pseudomonadota
+gram_negative	major facilitator superfamily (MFS) antibiotic efflux pump	2	-0.212086	-0.059672	330	708	885	1816	32	65	phylum	Pseudomonadota
+gram_negative	msr-type ABC-F protein	1	0	0	7	7	3	3	3	3	phylum	Pseudomonadota
+gram_negative	quinolone resistance protein (qnr)	2	0.286961	0.042984	25	333	951	6264	1	21	phylum	Pseudomonadota
+gram_negative	resistance-nodulation-cell division (RND) antibiotic efflux pump	2	0.125209	0.001889	69	506	329	5267	18	84	phylum	Pseudomonadota
+gram_negative	rifampin ADP-ribosyltransferase (Arr)	1	0	0	15	15	10	10	1	2	phylum	Pseudomonadota
+gram_negative	small multidrug resistance (SMR) antibiotic efflux pump	2	-0.033979	0.112597	5	44	11	101	6	19	phylum	Pseudomonadota
+gram_negative	sulfonamide resistant sul	2	0	0	634	634	2888	2888	7	51	phylum	Pseudomonadota
+gram_negative	tetracycline inactivation enzyme	1	0.833333	0.869048	40	40	2	12	1	3	phylum	Pseudomonadota
+gram_negative	trimethoprim resistant dihydrofolate reductase dfr	1	0.281915	0.261538	222	222	270	376	2	16	phylum	Pseudomonadota
+gram_negative	AAC(3)	2	0.138095	0.4	85	85	31	36	6	6	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	AAC(6')	2	0.023936	0.061364	140	140	320	329	3	13	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	AAC(6');AAC(6')-Ib-cr	2	0	0	80	80	146	146	3	10	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	ANT(2'')	1	0	0	80	80	140	140	2	1	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	ANT(3'')	1	0.001852	0.041667	439	439	1078	1080	6	24	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	APH(3'')	2	0.025	0.03125	54	54	150	156	6	12	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	APH(3')	2	0.081395	0.123404	92	92	73	87	6	5	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	APH(6)	2	0.006667	0.045455	48	48	190	192	6	14	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	ATP-binding cassette (ABC) antibiotic efflux pump	2	0.144917	0.087857	28	194	31	702	13	23	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	CARB beta-lactamase	1	0.89357	0.471897	24	24	48	451	1	2	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	Erm-like 23S rRNA methyltransferase	1	0	0	1	1	6	6	1	2	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	FONA beta-lactamase	1	0	0	0	38	0	5	1	1	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	GES beta-lactamase	1	0	0	87	87	87	87	1	1	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	IMP beta-lactamase	1	0	0	329	329	528	528	1	2	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	KPC beta-lactamase	1	0	0	271	271	813	813	1	2	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	MCR phosphoethanolamine transferase	1	-0.294127	0.076618	11	255	286	848	2	4	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	NDM beta-lactamase	1	0	0	192	192	96	96	1	1	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	OXA beta-lactamase without subfamily	2	0.563095	0.190124	18	44	63	467	5	14	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	OXA-1-like beta-lactamase	2	0	0	60	60	100	100	2	5	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	OXA-10-like beta-lactamase	1	0	0	270	270	171	171	1	2	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	OXA-114-like beta-lactamase	1	-0.333333	-0.333333	0	66	33	99	2	1	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	OXA-2-like beta-lactamase	1	0	0	46	46	184	184	1	3	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	OXA-364-like beta-lactamase	1	-0.333333	-0.333333	0	16	8	24	2	1	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	OXA-46-like beta-lactamase	1	0	0	10	10	40	40	1	3	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	OXA-5-like beta-lactamase	1	0	0	12	12	8	8	1	2	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	TEM beta-lactamase	2	-0.18167	-0.125	3910	5472	1173	1173	9	3	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	chloramphenicol acetyltransferase (CAT)	2	0.250289	0.292876	70	80	134	222	7	20	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	fosC phosphotransferase family	1	0	0	2	2	6	6	1	2	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	fosfomycin thiol transferase	2	-0.35	-0.409524	9	31	12	24	1	8	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	lincosamide nucleotidyltransferase (LNU)	1	0	0	2	2	2	2	1	1	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	macrolide esterase	1	0	0	15	15	4	4	4	2	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	macrolide phosphotransferase (MPH)	2	0	0	9	9	19	19	3	9	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	major facilitator superfamily (MFS) antibiotic efflux pump	2	-0.227215	-0.059429	296	651	766	1547	27	45	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	msr-type ABC-F protein	1	0	0	7	7	3	3	3	3	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	quinolone resistance protein (qnr)	2	0.286961	0.042984	25	333	951	6264	1	21	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	resistance-nodulation-cell division (RND) antibiotic efflux pump	2	0.125152	-0.001757	69	506	328	5253	18	74	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	rifampin ADP-ribosyltransferase (Arr)	1	0	0	15	15	10	10	1	2	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	small multidrug resistance (SMR) antibiotic efflux pump	2	-0.028808	0.135259	5	44	10	100	6	18	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	sulfonamide resistant sul	2	0	0	634	634	2516	2516	7	40	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	tetracycline inactivation enzyme	1	0.833333	0.869048	40	40	2	12	1	3	class	Pseudomonadota:Gammaproteobacteria
+gram_negative	trimethoprim resistant dihydrofolate reductase dfr	1	0.281915	0.261538	222	222	270	376	2	16	class	Pseudomonadota:Gammaproteobacteria
+gram_positive	AAC(2')	1	1	1	1	1	0	5	1	1	class	Bacillota:Bacilli
+gram_positive	AAC(6')	1	1	1	8	8	0	8	1	1	class	Bacillota:Bacilli
+gram_positive	ANT(4')	1	0.888889	0.75	1	1	1	9	1	4	class	Bacillota:Bacilli
+gram_positive	ANT(6)	2	0.712773	0.656569	97	104	5	15	7	3	class	Bacillota:Bacilli
+gram_positive	ANT(9)	1	1	1	2	2	0	2	1	1	class	Bacillota:Bacilli
+gram_positive	ATP-binding cassette (ABC) antibiotic efflux pump	2	0.164835	0.170333	90	654	2	64	11	10	class	Bacillota:Bacilli
+gram_positive	Cfr-like 23S rRNA methyltransferase	2	0.034719	0.148726	5	32	30	226	7	23	class	Bacillota:Bacilli
+gram_positive	Erm-like 23S rRNA methyltransferase	2	0.388527	0.399201	89	111	8	25	13	13	class	Bacillota:Bacilli
+gram_positive	Miscellaneous ABC-F subfamily ATP-binding cassette ribosomal protection proteins	2	0.964286	0.964286	231	231	1	15	3	1	class	Bacillota:Bacilli
+gram_positive	TlrA-like 23S rRNA methyltransferase	2	-0.185119	0.011982	41	350	2	6	2	5	class	Bacillota:Bacilli
+gram_positive	Van ligase;glycopeptide resistance gene cluster	2	-0.069444	-0.020833	5	10	11	21	5	9	class	Bacillota:Bacilli
+gram_positive	chloramphenicol acetyltransferase (CAT)	1	0.351064	0.461538	6	12	7	47	2	13	class	Bacillota:Bacilli
+gram_positive	fosfomycin thiol transferase	2	-0.013041	0.120032	2	18	57	372	6	37	class	Bacillota:Bacilli
+gram_positive	glycopeptide resistance gene cluster;vanH	2	0.383333	0.466667	2	2	7	11	2	6	class	Bacillota:Bacilli
+gram_positive	glycopeptide resistance gene cluster;vanR	2	0.008303	0.010398	6	19	24	95	9	31	class	Bacillota:Bacilli
+gram_positive	glycopeptide resistance gene cluster;vanS	2	-0.033945	0.015516	4	11	15	50	6	17	class	Bacillota:Bacilli
+gram_positive	glycopeptide resistance gene cluster;vanX	2	0.341667	0.466667	4	4	14	22	2	6	class	Bacillota:Bacilli
+gram_positive	glycopeptide resistance gene cluster;vanY	2	0.625	0.625	2	2	3	10	2	7	class	Bacillota:Bacilli
+gram_positive	glycopeptide resistance gene cluster;vanZ	2	0.291667	0.260417	2	2	6	13	2	8	class	Bacillota:Bacilli
+gram_positive	lincosamide nucleotidyltransferase (LNU)	2	0.758333	0.548718	23	26	6	20	10	6	class	Bacillota:Bacilli
+gram_positive	lsa-type ABC-F protein	2	-0.095925	-0.015377	5	23	23	132	11	35	class	Bacillota:Bacilli
+gram_positive	macrolide phosphotransferase (MPH)	2	0.611905	0.631061	7	8	7	52	2	10	class	Bacillota:Bacilli
+gram_positive	major facilitator superfamily (MFS) antibiotic efflux pump	2	0.157978	0.289444	123	502	82	771	15	55	class	Bacillota:Bacilli
+gram_positive	msr-type ABC-F protein	2	0.656602	0.579691	154	208	3	23	7	13	class	Bacillota:Bacilli
+gram_positive	small multidrug resistance (SMR) antibiotic efflux pump	1	0.25	0.25	1	4	0	34	1	1	class	Bacillota:Bacilli
+gram_positive	streptogramin vat acetyltransferase	2	0.345588	0.291667	1	5	2	21	4	9	class	Bacillota:Bacilli
+gram_positive	streptothricin acetyltransferase (SAT)	2	0.803571	0.803571	7	7	3	18	4	1	class	Bacillota:Bacilli
+gram_positive	tetracycline-resistant ribosomal protection protein	1	-0.174003	-0.205551	1989	2408	60	60	19	4	class	Bacillota:Bacilli
+gram_positive	trimethoprim resistant dihydrofolate reductase dfr	2	-0.075055	-0.059502	11	62	42	102	8	14	class	Bacillota:Bacilli
+gram_positive	Cfr-like 23S rRNA methyltransferase	2	-0.033212	-0.037819	25	158	1	6	96	4	class	Bacillota:Clostridia
+gram_positive	Van ligase;glycopeptide resistance gene cluster	1	0.066667	0.071429	1	15	0	1	14	1	class	Bacillota:Clostridia
+gram_positive	chloramphenicol acetyltransferase (CAT)	2	0.611842	0.645833	12	23	0	4	10	1	class	Bacillota:Clostridia
+gram_positive	fosfomycin thiol transferase	1	0.5	0.5	1	2	0	1	2	1	class	Bacillota:Clostridia
+gram_positive	glycopeptide resistance gene cluster;vanR	2	0.055594	0.082381	12	94	1	10	55	8	class	Bacillota:Clostridia
+gram_positive	glycopeptide resistance gene cluster;vanX	1	0.058824	0.058824	1	17	0	2	17	2	class	Bacillota:Clostridia
+gram_positive	lincosamide nucleotidyltransferase (LNU)	2	0.857143	0.851064	56	72	0	2	55	2	class	Bacillota:Clostridia
+gram_positive	lsa-type ABC-F protein	1	0.5	0.5	1	2	0	1	2	1	class	Bacillota:Clostridia
+gram_positive	macrolide phosphotransferase (MPH)	1	0.333333	0.25	1	3	0	2	2	2	class	Bacillota:Clostridia
+gram_positive	major facilitator superfamily (MFS) antibiotic efflux pump	1	0.321053	0.338768	61	190	0	4	46	1	class	Bacillota:Clostridia
+gram_positive	msr-type ABC-F protein	1	0.5	0.53125	9	18	0	1	16	1	class	Bacillota:Clostridia
+gram_positive	streptogramin vat acetyltransferase	2	0.045455	0.083333	1	13	0	3	7	2	class	Bacillota:Clostridia
+gram_positive	tetracycline-resistant ribosomal protection protein	2	-0.469027	-0.219711	2673	6330	22	26	205	4	class	Bacillota:Clostridia

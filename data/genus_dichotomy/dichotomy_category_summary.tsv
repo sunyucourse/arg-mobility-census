@@ -1,0 +1,41 @@
+level	evidence_tier	category	n_genera	n_qualified_genomes	median_qualified_genomes_per_genus	median_annotation_rate
+full_R232_all_genomes	all_tiers	host_associated	3185	516977	8.0	0.6056338028169014
+full_R232_all_genomes	all_tiers	environmental	12768	217310	4.0	0.6
+full_R232_all_genomes	all_tiers	mixed	2974	123674	6.0	0.4
+full_R232_all_genomes	all_tiers	unknown	18560	43073	1.0	0.0
+full_R232_all_genomes	all_tiers	no_qualified_genomes	16	0	0.0	
+full_R232_all_genomes	primary	host_associated	1456	507879	38.0	0.5666666666666667
+full_R232_all_genomes	primary	environmental	2880	172601	22.0	0.5392307692307692
+full_R232_all_genomes	primary	mixed	765	107650	33.0	0.3333333333333333
+full_R232_all_genomes	primary	unknown	0	0		
+full_R232_all_genomes	primary	no_qualified_genomes	0	0		
+full_R232_all_genomes	low_evidence	host_associated	1729	9098	3.0	0.75
+full_R232_all_genomes	low_evidence	environmental	9888	44709	2.0	0.6666666666666666
+full_R232_all_genomes	low_evidence	mixed	2209	16024	4.0	0.5
+full_R232_all_genomes	low_evidence	unknown	0	0		
+full_R232_all_genomes	low_evidence	no_qualified_genomes	0	0		
+full_R232_all_genomes	none	host_associated	0	0		
+full_R232_all_genomes	none	environmental	0	0		
+full_R232_all_genomes	none	mixed	0	0		
+full_R232_all_genomes	none	unknown	18560	43073	1.0	0.0
+full_R232_all_genomes	none	no_qualified_genomes	16	0	0.0	
+species_representatives	all_tiers	host_associated	2937	38764	4.0	0.6
+species_representatives	all_tiers	environmental	12381	96552	2.0	0.65
+species_representatives	all_tiers	mixed	2771	29142	4.0	0.5
+species_representatives	all_tiers	unknown	19393	35362	1.0	0.0
+species_representatives	all_tiers	no_qualified_genomes	21	0	0.0	
+species_representatives	primary	host_associated	737	29757	20.0	0.5555555555555556
+species_representatives	primary	environmental	1449	57668	20.0	0.43902439024390244
+species_representatives	primary	mixed	428	18020	24.0	0.35714285714285715
+species_representatives	primary	unknown	0	0		
+species_representatives	primary	no_qualified_genomes	0	0		
+species_representatives	low_evidence	host_associated	2200	9007	2.0	0.6666666666666666
+species_representatives	low_evidence	environmental	10932	38884	2.0	0.6666666666666666
+species_representatives	low_evidence	mixed	2343	11122	3.0	0.5
+species_representatives	low_evidence	unknown	0	0		
+species_representatives	low_evidence	no_qualified_genomes	0	0		
+species_representatives	none	host_associated	0	0		
+species_representatives	none	environmental	0	0		
+species_representatives	none	mixed	0	0		
+species_representatives	none	unknown	19393	35362	1.0	0.0
+species_representatives	none	no_qualified_genomes	21	0	0.0	

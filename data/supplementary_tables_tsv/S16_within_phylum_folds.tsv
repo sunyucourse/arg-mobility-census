@@ -1,0 +1,27 @@
+Table S16 | Within-phylum occupancy folds (exploratory; pair caliber only). Observed occupancy pairs and the size-stratified null are both restricted to the phylum's own genera, so each fold measures ecological sorting among genera of the same phylum, separated from between-phylum composition (null seed 23211, 9,999 draws; bootstrap 2,000 resamples, seed 20261113; add-one tail p). Both evidence tiers shown.									
+									
+phylum	tier	category	obs	null_mean	point	ci_lo	ci_hi	p_enrich	p_deplete
+Actinomycetota	union	host_associated	136	77.326533	1.758775	1.564793	1.952758	0.0001	1
+Actinomycetota	union	environmental	379	556.294629	0.681294	0.636353	0.726234	1	0.0001
+Actinomycetota	union	mixed	139	154.006001	0.902562	0.772697	1.038921	0.9357	0.0761
+Actinomycetota	primary	host_associated	80	62.839884	1.273077	1.177596	1.384471	0.0027	0.9982
+Actinomycetota	primary	environmental	183	409.072107	0.447354	0.415575	0.476689	1	0.0001
+Actinomycetota	primary	mixed	96	131.544054	0.729794	0.630967	0.836222	1	0.0001
+Bacillota	union	host_associated	1568	1553.883688	1.009085	0.980125	1.037401	0.2538	0.7616
+Bacillota	union	environmental	481	580.715472	0.828289	0.774906	0.883393	1	0.0001
+Bacillota	union	mixed	291	276.787979	1.051346	0.939347	1.163345	0.184	0.8328
+Bacillota	primary	host_associated	935	1180.007601	0.792368	0.777961	0.807622	1	0.0001
+Bacillota	primary	environmental	280	373.10401	0.750461	0.704897	0.798705	1	0.0001
+Bacillota	primary	mixed	88	122.170017	0.720308	0.581157	0.859458	0.9998	0.0005
+Bacteroidota	union	host_associated	196	161.715072	1.212008	1.081996	1.341866	0.0001	1
+Bacteroidota	union	environmental	151	264.712271	0.570431	0.502432	0.638429	1	0.0001
+Bacteroidota	union	mixed	160	90.050505	1.776781	1.565788	1.998878	0.0001	1
+Bacteroidota	primary	host_associated	162	145.727973	1.11166	1.008557	1.221454	0.0341	0.9734
+Bacteroidota	primary	environmental	105	188.79928	0.556146	0.4714	0.635596	1	0.0001
+Bacteroidota	primary	mixed	82	61.719372	1.328594	1.101761	1.555427	0.0037	0.9978
+Pseudomonadota	union	host_associated	257	52.459246	4.899041	4.403418	5.394664	0.0001	1
+Pseudomonadota	union	environmental	675	1154.122412	0.58486	0.551068	0.621251	1	0.0001
+Pseudomonadota	union	mixed	705	483.693169	1.457536	1.374839	1.540233	0.0001	1
+Pseudomonadota	primary	host_associated	71	26.413441	2.688025	2.271571	3.142339	0.0001	1
+Pseudomonadota	primary	environmental	417	807.336634	0.516513	0.484309	0.552434	1	0.0001
+Pseudomonadota	primary	mixed	477	348.784478	1.367607	1.281522	1.445018	0.0001	1

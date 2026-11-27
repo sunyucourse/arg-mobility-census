@@ -1,0 +1,95 @@
+Table S4 | Exploratory analyses (all labeled exploratory in the text). Block 1: hit-weighted mobile-context rate by resistance-mechanism class. Block 2: case families spanning the mobile-to-settled spectrum. Block 3: per-family host-minus-environment contrast under the mobileOG-strict parallel indicator (exploratory; simplified protocol without cell balancing).					
+					
+Block 1 | Mechanism gradient (exploratory)					
+mechanism	n_families	n_evaluable	n_positive	rate	
+antibiotic target replacement	3	13207	12644	0.957371	
+antibiotic inactivation	153	87582	45621	0.520895	
+no_CARD_record	8	10546	4231	0.401195	
+antibiotic target protection	7	27629	9926	0.35926	
+antibiotic target alteration	16	7319	1632	0.222981	
+antibiotic efflux	3	15962	1280	0.08019	
+					
+Block 2 | Case families					
+family	n_evaluable	n_positive	rate	n_genera	n_genomes
+KPC beta-lactamase	2168	2168	1	6	7
+ANT(3'')	5184	5164	0.996142	110	197
+sulfonamide resistant sul	11377	11166	0.981454	180	355
+TEM beta-lactamase	14068	11339	0.806014	21	32
+CTX-M beta-lactamase	5354	2986	0.557714	11	18
+tetracycline-resistant ribosomal protection protein	14629	7600	0.519516	444	1101
+MCR phosphoethanolamine transferase	1518	635	0.418314	8	46
+quinolone resistance protein (qnr)	12043	1753	0.145562	37	260
+BlaB beta-lactamase	400	0	0	1	8
+					
+Block 3 | mobileOG-strict parallel indicator (exploratory)					
+family	delta_mob	n_h	n_e	lineage	
+CARB beta-lactamase	0.926267	24	651	gram_negative	
+OXA beta-lactamase without subfamily	0.30355	59	497	gram_negative	
+trimethoprim resistant dihydrofolate reductase dfr	0.348511	414	536	gram_negative	
+quinolone resistance protein (qnr)	-0.324279	333	6503	gram_negative	
+tetracycline inactivation enzyme	0.327196	233	338	gram_negative	
+chloramphenicol acetyltransferase (CAT)	0.579786	165	328	gram_negative	
+Erm-like 23S rRNA methyltransferase	0.71779	464	201	gram_negative	
+ANT(6)	0.321669	354	31	gram_negative	
+macrolide esterase	0.200993	26	31	gram_negative	
+ATP-binding cassette (ABC) antibiotic efflux pump	0.195726	838	3746	gram_negative	
+AAC(3)	0.807377	91	244	gram_negative	
+resistance-nodulation-cell division (RND) antibiotic efflux pump	0.250548	579	5329	gram_negative	
+macrolide phosphotransferase (MPH)	0.396635	32	78	gram_negative	
+APH(6)	0.131195	180	343	gram_negative	
+APH(3')	0.146783	417	350	gram_negative	
+AAC(6')	0.404984	166	321	gram_negative	
+APH(3'')	0.13253	108	249	gram_negative	
+ANT(3'')	0.184292	704	1286	gram_negative	
+AAC(6');AAC(6')-Ib-cr	0.116279	80	86	gram_negative	
+ANT(2'')	0	80	140	gram_negative	
+IMP beta-lactamase	0.075758	329	528	gram_negative	
+NDM beta-lactamase	0	288	96	gram_negative	
+OXA-1-like beta-lactamase	0	60	80	gram_negative	
+OXA-10-like beta-lactamase	0.310345	270	261	gram_negative	
+OXA-2-like beta-lactamase	0.2	46	230	gram_negative	
+OXA-46-like beta-lactamase	0.2	10	50	gram_negative	
+OXA-5-like beta-lactamase	0.333333	12	12	gram_negative	
+glycopeptide resistance gene cluster;vanR	0.105102	141	2651	gram_negative	
+rifampin ADP-ribosyltransferase (Arr)	0.347826	15	23	gram_negative	
+sulfonamide resistant sul	0.009687	1222	3510	gram_negative	
+small multidrug resistance (SMR) antibiotic efflux pump	0.10641	52	135	gram_negative	
+msr-type ABC-F protein	0.491052	292	31	gram_negative	
+TEM beta-lactamase	-0.066348	5863	5083	gram_negative	
+major facilitator superfamily (MFS) antibiotic efflux pump	0.099585	2018	3216	gram_negative	
+MCR phosphoethanolamine transferase	-0.545048	255	1185	gram_negative	
+lincosamide nucleotidyltransferase (LNU)	0.512527	175	39	gram_negative	
+OXA-114-like beta-lactamase	0	66	153	gram_negative	
+OXA-364-like beta-lactamase	0	16	40	gram_negative	
+fosfomycin thiol transferase	0.189428	55	399	gram_negative	
+tetracycline-resistant ribosomal protection protein	0.286287	15779	152	gram_negative	
+AAC(3)	0.807377	91	244	gram_positive	
+APH(6)	0.131195	180	343	gram_positive	
+APH(3'')	0.13253	108	249	gram_positive	
+streptothricin acetyltransferase (SAT)	0.870968	31	31	gram_positive	
+Miscellaneous ABC-F subfamily ATP-binding cassette ribosomal protection proteins	0.872627	325	53	gram_positive	
+AAC(6')	0.404984	166	321	gram_positive	
+lincosamide nucleotidyltransferase (LNU)	0.512527	175	39	gram_positive	
+chloramphenicol acetyltransferase (CAT)	0.579786	165	328	gram_positive	
+macrolide phosphotransferase (MPH)	0.396635	32	78	gram_positive	
+msr-type ABC-F protein	0.491052	292	31	gram_positive	
+Erm-like 23S rRNA methyltransferase	0.71779	464	201	gram_positive	
+ANT(6)	0.321669	354	31	gram_positive	
+small multidrug resistance (SMR) antibiotic efflux pump	0.10641	52	135	gram_positive	
+major facilitator superfamily (MFS) antibiotic efflux pump	0.099585	2018	3216	gram_positive	
+APH(3')	0.146783	417	350	gram_positive	
+ATP-binding cassette (ABC) antibiotic efflux pump	0.195726	838	3746	gram_positive	
+streptogramin vat acetyltransferase	0.210526	19	22	gram_positive	
+glycopeptide resistance gene cluster;vanR	0.105102	141	2651	gram_positive	
+Cfr-like 23S rRNA methyltransferase	0.819336	278	227	gram_positive	
+lsa-type ABC-F protein	0.394616	86	127	gram_positive	
+tetracycline-resistant ribosomal protection protein	0.286287	15779	152	gram_positive	
+fosfomycin thiol transferase	0.189428	55	399	gram_positive	
+ANT(3'')	0.184292	704	1286	gram_positive	
+sulfonamide resistant sul	0.009687	1222	3510	gram_positive	
+glycopeptide resistance gene cluster;vanX	0.29694	31	117	gram_positive	
+trimethoprim resistant dihydrofolate reductase dfr	0.348511	414	536	gram_positive	
+TlrA-like 23S rRNA methyltransferase	0.125	344	11	gram_positive	
+Van ligase;glycopeptide resistance gene cluster	0.242752	37	55	gram_positive	
+glycopeptide resistance gene cluster;vanS	0.018519	30	54	gram_positive	
+glycopeptide resistance gene cluster;vanH	0.179167	16	15	gram_positive	

@@ -1,0 +1,143 @@
+Table S14 | Plasmid/chromosome stratification within finished genomes (NCBI assembly levels Complete Genome or Chromosome; 2,970 hit-carrying genomes, 63,177 hit rows; contig roles from NCBI assembly reports, 365/365 header cross-check agreement). Block 1: plasmid share of ARG hits by lineage x ecological category. Block 2: structured-element proximity rate by contig role (registered indicator, +/-10 kb). Block 3: S2 host-minus-environment verdicts recomputed on chromosome-only and plasmid-only arms (family-block bootstrap, seed 20261115; label permutation, seed 20261116). Block 4: S1 occupancy folds recomputed on each arm under the frozen full-frame stratified null. Block 5: frame sensitivity — the same folds under nulls re-weighted by subset-frame genus sampling effort (finished genomes per genus; plasmid-carrying finished genomes per genus for the plasmid arm).										
+										
+Block 1 | Plasmid share of hits										
+set	lineage	category	n_hits	n_plasmid	plasmid_share					
+all_hits	gram_negative	environmental	11866	1769	0.1491					
+all_hits	gram_negative	host_associated	8074	2364	0.2928					
+all_hits	gram_negative	mixed	34407	10057	0.2923					
+all_hits	gram_negative	no_qualified_genomes	8	0	0					
+all_hits	gram_negative	unknown	965	135	0.1399					
+all_hits	gram_positive	environmental	2302	119	0.0517					
+all_hits	gram_positive	host_associated	3678	189	0.0514					
+all_hits	gram_positive	mixed	1281	1	0.0008					
+all_hits	gram_positive	unknown	159	4	0.0252					
+all_hits	other_ambiguous	environmental	60	19	0.3167					
+all_hits	other_ambiguous	host_associated	129	0	0					
+all_hits	other_ambiguous	mixed	125	72	0.576					
+all_hits	other_ambiguous	unknown	123	0	0					
+evaluable_hits	gram_negative	environmental	11776	1693	0.1438					
+evaluable_hits	gram_negative	host_associated	8041	2334	0.2903					
+evaluable_hits	gram_negative	mixed	34329	9980	0.2907					
+evaluable_hits	gram_negative	no_qualified_genomes	8	0	0					
+evaluable_hits	gram_negative	unknown	915	89	0.0973					
+evaluable_hits	gram_positive	environmental	2284	103	0.0451					
+evaluable_hits	gram_positive	host_associated	3595	157	0.0437					
+evaluable_hits	gram_positive	mixed	1280	0	0					
+evaluable_hits	gram_positive	unknown	159	4	0.0252					
+evaluable_hits	other_ambiguous	environmental	60	19	0.3167					
+evaluable_hits	other_ambiguous	host_associated	129	0	0					
+evaluable_hits	other_ambiguous	mixed	125	72	0.576					
+evaluable_hits	other_ambiguous	unknown	123	0	0					
+										
+Block 2 | Mobile-context rate by contig role										
+scope	role	n_evaluable	n_positive	rate						
+overall	chromosome	48329	18770	0.3884						
+overall	other	44	44	1						
+overall	plasmid	14451	14250	0.9861						
+gram_negative	chromosome	40929	15710	0.3838						
+gram_negative	other	44	44	1						
+gram_negative	plasmid	14096	13924	0.9878						
+gram_positive	chromosome	7054	2842	0.4029						
+gram_positive	plasmid	264	235	0.8902						
+other_ambiguous	chromosome	346	218	0.6301						
+other_ambiguous	plasmid	91	91	1						
+										
+Block 3 | S2 verdicts by arm (chromosome-only / plasmid-only)										
+arm	lineage	caliber	n_families	median	ci_lo	ci_hi	n_pos	n_neg	n_zero	binom_p
+chromosome	gram_negative	delta_site	31	0.008779	0	0.241667	16	4	11	0.011818
+chromosome	gram_positive	delta_site	28	0.243114	0.002083	0.490158	19	6	3	0.014633
+chromosome	gram_negative	delta_unit	31	0.02	0	0.181985	16	4	11	0.011818
+chromosome	gram_positive	delta_unit	28	0.186964	0	0.280707	18	7	3	0.043285
+plasmid	gram_negative	delta_site	16	0	0	0	2	0	14	0.5
+plasmid	gram_positive	delta_site	9	0	0	1	4	1	4	0.375
+plasmid	gram_negative	delta_unit	16	0	0	0	2	0	14	0.5
+plasmid	gram_positive	delta_unit	9	0	0	1	4	1	4	0.375
+										
+Block 3b | Label-permutation p values by arm										
+arm	lineage	caliber	obs_median	perm_addone_p	n_families					
+chromosome	gram_negative	d_site	0.008779	0.0342	31					
+chromosome	gram_negative	d_unit	0.02	0.0192	31					
+chromosome	gram_positive	d_site	0.243114	0.0033	28					
+chromosome	gram_positive	d_unit	0.186964	0.003	28					
+plasmid	gram_negative	d_site	0	0.8869	16					
+plasmid	gram_negative	d_unit	0	0.888	16					
+plasmid	gram_positive	d_site	0	0.7356	9					
+plasmid	gram_positive	d_unit	0	0.7609	9					
+										
+Block 4 | S1 folds by arm (frozen full-frame null)										
+arm	caliber	tier	outcome	obs	null_mean	point	ci_lo	ci_hi	p_enrich	p_deplete
+finished_all	pair	union	host_associated	6341	2503.964996	2.532384	2.489252	2.573139	0.0001	1
+finished_all	pair	union	environmental	5446	13165.137514	0.413668	0.405159	0.422178	1	0.0001
+finished_all	pair	union	mixed	12317	4897.809181	2.514798	2.487643	2.542157	0.0001	1
+finished_all	pair	primary	host_associated	3195	1896.533553	1.684653	1.65987	1.70838	0.0001	1
+finished_all	pair	primary	environmental	3222	8120.528253	0.396772	0.386425	0.407486	1	0.0001
+finished_all	pair	primary	mixed	9684	3277.715572	2.954497	2.927039	2.981345	0.0001	1
+finished_all	cell	union	host_associated	548	239.559656	2.28753	2.149778	2.425283	0.0001	1
+finished_all	cell	union	environmental	584	963.353635	0.606216	0.567808	0.641509	1	0.0001
+finished_all	cell	union	mixed	542	337.823782	1.604387	1.497822	1.719832	0.0001	1
+finished_all	cell	primary	host_associated	306	185.639564	1.648356	1.54062	1.750704	0.0001	1
+finished_all	cell	primary	environmental	388	598.59556	0.648184	0.606419	0.693289	1	0.0001
+finished_all	cell	primary	mixed	343	221.952795	1.545374	1.419221	1.676032	0.0001	1
+chromosome_only	pair	union	host_associated	5232	2312.79508	2.262198	2.223705	2.301977	0.0001	1
+chromosome_only	pair	union	environmental	4495	9771.335234	0.460019	0.449376	0.470767	1	0.0001
+chromosome_only	pair	union	mixed	8567	3604.475148	2.376768	2.344585	2.409227	0.0001	1
+chromosome_only	pair	primary	host_associated	3092	1779.138314	1.73792	1.711503	1.762651	0.0001	1
+chromosome_only	pair	primary	environmental	2469	6000.09711	0.411493	0.39916	0.423664	1	0.0001
+chromosome_only	pair	primary	mixed	6174	2406.050605	2.566031	2.534028	2.598875	0.0001	1
+chromosome_only	cell	union	host_associated	512	225.714671	2.268351	2.131009	2.405692	0.0001	1
+chromosome_only	cell	union	environmental	525	868.616262	0.60441	0.562964	0.640099	1	0.0001
+chromosome_only	cell	union	mixed	472	302.852385	1.558515	1.446249	1.674083	0.0001	1
+chromosome_only	cell	primary	host_associated	289	175.178718	1.649744	1.5527	1.752496	0.0001	1
+chromosome_only	cell	primary	environmental	350	539.691169	0.648519	0.604003	0.692989	1	0.0001
+chromosome_only	cell	primary	mixed	284	198.563256	1.430275	1.299334	1.556179	0.0001	1
+plasmid_only	pair	union	host_associated	1474	280.481448	5.25525	5.059069	5.451341	0.0001	1
+plasmid_only	pair	union	environmental	1445	4771.120312	0.302864	0.292379	0.313972	1	0.0001
+plasmid_only	pair	union	mixed	5329	1813.273127	2.938884	2.901383	2.977489	0.0001	1
+plasmid_only	pair	primary	host_associated	156	175.942594	0.886653	0.807081	0.966224	0.9518	0.0561
+plasmid_only	pair	primary	environmental	1187	2992.164716	0.396703	0.383	0.410405	1	0.0001
+plasmid_only	pair	primary	mixed	4698	1222.733573	3.842211	3.808659	3.87656	0.0001	1
+plasmid_only	cell	union	host_associated	70	25.723572	2.721239	2.293616	3.148863	0.0001	1
+plasmid_only	cell	union	environmental	102	168.777878	0.604345	0.52732	0.687294	1	0.0001
+plasmid_only	cell	union	mixed	125	61.526553	2.031643	1.771593	2.259187	0.0001	1
+plasmid_only	cell	primary	host_associated	33	19.469847	1.694929	1.38676	2.054459	0.0006	0.9996
+plasmid_only	cell	primary	environmental	74	105.660166	0.700359	0.596251	0.804466	1	0.0001
+plasmid_only	cell	primary	mixed	112	40.934493	2.736079	2.467357	3.004801	0.0001	1
+										
+Block 5 | S1 folds by arm (subset-frame null; frame sensitivity)										
+arm	caliber	tier	outcome	obs	null_mean	point	ci_lo	ci_hi	p_enrich	p_deplete
+finished_all_subsetW	pair	union	host_associated	6341	5598.267427	1.132672	1.113023	1.151521	0.0001	1
+finished_all_subsetW	pair	union	environmental	5446	9052.359236	0.601611	0.589128	0.613768	1	0.0001
+finished_all_subsetW	pair	union	mixed	12315	8612.142114	1.429958	1.416018	1.445346	0.0001	1
+finished_all_subsetW	pair	primary	host_associated	3195	3860.429743	0.827628	0.815576	0.840075	1	0.0001
+finished_all_subsetW	pair	primary	environmental	3222	7074.707471	0.455425	0.442562	0.46738	1	0.0001
+finished_all_subsetW	pair	primary	mixed	9683	7084.894689	1.366711	1.35435	1.379488	0.0001	1
+finished_all_subsetW	cell	union	host_associated	548	521.584558	1.050645	0.985363	1.111085	0.0273	0.977
+finished_all_subsetW	cell	union	environmental	584	659.552455	0.885449	0.826318	0.933967	1	0.0001
+finished_all_subsetW	cell	union	mixed	540	562.319632	0.960308	0.891797	1.028819	0.8957	0.1154
+finished_all_subsetW	cell	primary	host_associated	306	379.384638	0.806569	0.759124	0.858034	1	0.0001
+finished_all_subsetW	cell	primary	environmental	388	531.742374	0.729677	0.680781	0.775799	1	0.0001
+finished_all_subsetW	cell	primary	mixed	342	458.062306	0.746623	0.685496	0.803384	1	0.0001
+chromosome_subsetW	pair	union	host_associated	5232	4997.688069	1.046884	1.031372	1.064997	0.0001	1
+chromosome_subsetW	pair	union	environmental	4495	6478.637864	0.693819	0.678846	0.709254	1	0.0001
+chromosome_subsetW	pair	union	mixed	8565	6242.235324	1.372105	1.353361	1.392222	0.0001	1
+chromosome_subsetW	pair	primary	host_associated	3092	3656.072307	0.845716	0.833264	0.857204	1	0.0001
+chromosome_subsetW	pair	primary	environmental	2469	5086.239624	0.485427	0.470485	0.499986	1	0.0001
+chromosome_subsetW	pair	primary	mixed	6173	5138.993499	1.201208	1.185446	1.216877	0.0001	1
+chromosome_subsetW	cell	union	host_associated	512	489.533553	1.045894	0.982568	1.102121	0.0449	0.9612
+chromosome_subsetW	cell	union	environmental	525	589.844584	0.890065	0.834118	0.944317	1	0.0001
+chromosome_subsetW	cell	union	mixed	470	500.853285	0.938399	0.869466	1.007331	0.9656	0.0385
+chromosome_subsetW	cell	primary	host_associated	289	359.069207	0.804859	0.760299	0.857773	1	0.0001
+chromosome_subsetW	cell	primary	environmental	350	477.0002	0.733752	0.681341	0.779874	1	0.0001
+chromosome_subsetW	cell	primary	mixed	283	407.524252	0.694437	0.639164	0.753329	1	0.0001
+plasmid_subsetW	pair	union	host_associated	1474	1126.331233	1.308674	1.263816	1.358859	0.0001	1
+plasmid_subsetW	pair	union	environmental	1445	3594.754875	0.401975	0.387919	0.417275	1	0.0001
+plasmid_subsetW	pair	union	mixed	5329	3248.160916	1.640621	1.619363	1.662787	0.0001	1
+plasmid_subsetW	pair	primary	host_associated	156	315.256726	0.494835	0.456771	0.542415	1	0.0001
+plasmid_subsetW	pair	primary	environmental	1187	2788.248725	0.425715	0.411728	0.439174	1	0.0001
+plasmid_subsetW	pair	primary	mixed	4698	2778.039504	1.691121	1.677253	1.704628	0.0001	1
+plasmid_subsetW	cell	union	host_associated	70	71.118412	0.984274	0.829602	1.138946	0.6079	0.459
+plasmid_subsetW	cell	union	environmental	102	121.255626	0.841198	0.746151	0.956657	0.9967	0.0049
+plasmid_subsetW	cell	union	mixed	125	103.236124	1.210816	1.060433	1.346428	0.003	0.9979
+plasmid_subsetW	cell	primary	host_associated	33	44.748775	0.73745	0.603368	0.893879	0.9987	0.003
+plasmid_subsetW	cell	primary	environmental	74	92.763276	0.797729	0.673489	0.916311	0.9974	0.004
+plasmid_subsetW	cell	primary	mixed	112	88.947495	1.25917	1.135501	1.388741	0.0011	0.9994

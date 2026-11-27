@@ -1,0 +1,53 @@
+{
+ "created_utc": "2026-11-06T10:02:32.481151+00:00",
+ "artifact": "GTDB R232 representatives protein DIAMOND database (build once, shared)",
+ "database_file": {
+  "filename": "gtdb_r232_reps_proteins.dmnd",
+  "bytes": 262164971520,
+  "md5": "bbd91d93c342e722c80e63411eb6bc02",
+  "diamond_internal_hash": "20692c75c51b95b08078459b625da5b2",
+  "sequences": 618638921,
+  "letters": 194814777433,
+  "location_note": "session machine h1b-scan local disk; rebuild path below if expired"
+ },
+ "source": {
+  "official_archive": "gtdb_proteins_aa_reps_r232.tar.gz",
+  "official_md5": "86de3eaaba22288ed6b6712b1c3fcac3",
+  "official_bytes": 131946537881,
+  "extraction_verification": {
+   "genomes": 199923,
+   "proteins": 618638921,
+   "whole_stream_md5_matches_official": true,
+   "per_segment_md5_verified": true,
+   "combined_fasta_bytes": 277524408309,
+   "combined_fasta_md5": "55e225917ce3c4316612d4262e878156",
+   "sequence_form": "raw official FASTA records, headers unchanged, no filtering (catalog quality flags all zero: no empty/internal-stop/illegal/duplicate)"
+  }
+ },
+ "build": {
+  "tool": "diamond makedb",
+  "diamond_version": "2.1.13",
+  "environment_lock": "D1a_v1.0/tooling/arg_qc_explicit.txt (bioconda diamond-2.1.13-h13889ed_0)",
+  "command": [
+   "diamond",
+   "makedb",
+   "--in",
+   "all_proteins_raw.fasta",
+   "--db",
+   "gtdb_r232_reps_proteins.dmnd",
+   "--threads",
+   "16"
+  ],
+  "block_size_index_chunks": "DIAMOND defaults (not set; algorithm parameters left untouched)",
+  "measured": {
+   "wall_seconds": 2871.9,
+   "peak_rss_bytes": 18852544512,
+   "threads": 16
+  }
+ },
+ "sharing": {
+  "H1b_search_parameters": "frozen ARG-QC template: blastp --sensitive --id 80 --query-cover 80 --max-target-seqs 0 --max-hsps 1 --evalue 0.001 --masking 0 --threads 16 (threads raised 2->16 under user authorization after byte-identical thread-invariance verification)",
+  "G4M_note": "G4-M reuses THIS .dmnd without rebuilding. G4-M search parameters are separately locked by G4-M (--very-sensitive or higher; minimum identity 30%) and differ from H1b's frozen template; database shared, search parameters and costs not shared.",
+  "rebuild_cost_if_expired": "~54 min extraction + ~48 min makedb from the recorded parameters"
+ }
+}

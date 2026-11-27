@@ -1,0 +1,72 @@
+{
+  "published_utc": "2026-11-06T03:39:56.445433+00:00",
+  "keyword_source": "user message 2026-11-06, verbatim from frozen prompt package; no additions or deletions after this publication",
+  "matching": {
+    "base": "casefold, strip, then word-boundary match (keyword flanked by non-alphanumeric characters or string endpoints)",
+    "sole_exception": "'intestin' matched as prefix (word-initial boundary + prefix) to retain intestinal/intestine",
+    "multiword_terms": "hot spring, root nodule, activated sludge, enrichment culture matched as whole phrases; internal separator is a single whitespace or hyphen",
+    "preservation": "original strings kept verbatim; no stemming; no synonym expansion; no keyword added or removed"
+  },
+  "dual_hit_rule": "a string hitting both host and environmental classes is ambiguous: not in either numerator, counted in the parseable denominator",
+  "ambiguous_rule": "ambiguous-list and open-class hits are always ambiguous: not in either numerator, counted in the parseable denominator; every ambiguous string reported individually",
+  "parseable_definition": "a source string is parseable iff it hits at least one class (host/environmental/ambiguous) under the frozen rules; missing tokens and no-hit strings are non-parseable",
+  "missing_exact_original": [
+    "none"
+  ],
+  "missing_strip_casefold_exact": [
+    "",
+    "-",
+    "_",
+    "missing",
+    "n/a",
+    "na",
+    "nan",
+    "not applicable",
+    "not collected",
+    "null",
+    "unknown"
+  ],
+  "open_class_operationalization": {
+    "frozen_open_class": "all culture-medium and experimental-treatment descriptions",
+    "detectors": [
+      "medium",
+      "media",
+      "broth",
+      "agar",
+      "culture",
+      "chemostat",
+      "incubated",
+      "inoculated",
+      "supplemented",
+      "treated",
+      "treatment",
+      "experiment"
+    ],
+    "note": "minimal fixed detector set operationalizing the frozen open class; every caught string is individually reported and auditable"
+  },
+  "refrozen_utc": "2026-11-06T04:00:43.989414+00:00",
+  "classification_order_superseded": [
+    "unknown (parseable/qualified < 0.5)",
+    "host_associated (host/parseable >= 0.70)",
+    "environmental (environmental/parseable >= 0.70)",
+    "mixed (both < 0.70)"
+  ],
+  "classification_order": [
+    "unknown (n_resolvable = 0)",
+    "low_evidence tier (n_resolvable 1-4): classified and reported separately",
+    "primary tier (n_resolvable >= 5)",
+    "host_associated (host/parseable >= 0.70)",
+    "environmental (environmental/parseable >= 0.70)",
+    "mixed (both < 0.70)"
+  ],
+  "rule1_abolition": "original 50% parseable-fraction gate abolished; see deviation_record.json",
+  "annotation_rate_covariate": "n_resolvable / n_QC_passing per genus; reported, never used for filtering",
+  "amendments": [
+    {
+      "amended_utc": "2026-11-06T04:15:16.399314+00:00",
+      "item": "open_class_detectors_full_publication",
+      "content": "The frozen rule clause 'all culture-medium and experimental-treatment descriptions' is operationalized by exactly these 12 detectors: medium, media, broth, agar, culture, chemostat, incubated, inoculated, supplemented, treated, treatment, experiment. Their exact match patterns and per-detector hit counts (unique strings, genome occurrences) are published in open_class_detectors_frozen.tsv, which is part of the frozen record. No detector may be added or removed without a new deviation record.",
+      "authorized_by": "user directive 四 (2026-11-06)"
+    }
+  ]
+}

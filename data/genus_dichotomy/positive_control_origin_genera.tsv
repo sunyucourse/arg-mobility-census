@@ -1,0 +1,31 @@
+ARG_group	origin_taxon_verbatim	gtdb_genus	mapping_method	mapping_note	category_full_level	evidence_tier_full	n_resolvable_full	annotation_rate_full	category_representative_level	evidence_tier_representatives
+APH(3’)-IV	Acinetobacter guillouiae	Acinetobacter	direct_genus_token	Acinetobacter	host_associated	primary	5488	0.33276740237691	mixed	primary
+AAC(6’)-Ih	Acinetobacter gyllenbergii	Acinetobacter	direct_genus_token	Acinetobacter	host_associated	primary	5488	0.33276740237691	mixed	primary
+FOX	Aeromonas allosaccharophila	Aeromonas	direct_genus_token	Aeromonas	mixed	primary	435	0.14740765842087428	environmental	low_evidence
+CMY-1/MOX-1	Aeromonas sanarelli	Aeromonas	direct_genus_token	Aeromonas	mixed	primary	435	0.14740765842087428	environmental	low_evidence
+MOX-2	A. caviae	Aeromonas	abbreviation_expanded_via_table_context	read as 'Aeromonas caviae' (nearest preceding unabbreviated genus; epithet confirmed in GTDB)	mixed	primary	435	0.14740765842087428	environmental	low_evidence
+MOX-9	Aeromonas media	Aeromonas	direct_genus_token	Aeromonas	mixed	primary	435	0.14740765842087428	environmental	low_evidence
+CMY-2-like	Citrobacter freundii	Citrobacter	direct_genus_token	Citrobacter	mixed	primary	612	0.20427236315086783	environmental	low_evidence
+DHA	Morganella morganii	Morganella	direct_genus_token	Morganella	host_associated	primary	117	0.20103092783505155	host_associated	low_evidence
+ACT-1	Enterobacter asburiae	Enterobacter	direct_genus_token	Enterobacter	host_associated	primary	2465	0.2353896103896104	mixed	primary
+MIR-1	Enterobacter cloacae	Enterobacter	direct_genus_token	Enterobacter	host_associated	primary	2465	0.2353896103896104	mixed	primary
+ACC	Hafnia alvei/paralvei	Hafnia	direct_genus_token	Hafnia	host_associated	primary	34	0.18579234972677597	unknown	none
+SHV	Klebsiella pneumoniae	Klebsiella	direct_genus_token	Klebsiella	host_associated	primary	9855	0.2805214767584185	mixed	primary
+OXA-23	Acinetobacter radioresistens	Acinetobacter	direct_genus_token	Acinetobacter	host_associated	primary	5488	0.33276740237691	mixed	primary
+OXA-48/181	Shewanella xiamenensis	Shewanella	direct_genus_token	Shewanella	mixed	primary	242	0.22511627906976744	environmental	primary
+OXA-51-like	Acinetobacter baumanii	Acinetobacter	direct_genus_token	Acinetobacter	host_associated	primary	5488	0.33276740237691	mixed	primary
+PER	Pararheinheimera spp.	Pararheinheimera	direct_genus_token	Pararheinheimera	mixed	primary	11	0.16666666666666666	mixed	primary
+CTX-M-8/9/25	Kluyvera georgina	Kluyvera	direct_genus_token	Kluyvera	mixed	primary	19	0.14393939393939395	host_associated	low_evidence
+CTX-M-1,2,3,4,5,6,7	Kluyvera ascorbata	Kluyvera	direct_genus_token	Kluyvera	mixed	primary	19	0.14393939393939395	host_associated	low_evidence
+LMB-1	Rheinheimera pacifica	Alishewanella	r232_ncbi_organism_name_mapping	4 R232 genomes with ncbi_organism_name exactly 'Rheinheimera pacifica' are all classified g__Alishewanella (s__Alishewanella pacifica x2, s__Alishewanella pacifica_A x1, s__Alishewanella sp002840125 x1); basis field: ncbi_organism_name -> gtdb_taxonomy	environmental	primary	25	0.23148148148148148	environmental	primary
+GPC-1	Shinella spp.	Shinella	direct_genus_token	Shinella	environmental	primary	21	0.2441860465116279	environmental	primary
+BKC-1	Shinella spp.	Shinella	direct_genus_token	Shinella	environmental	primary	21	0.2441860465116279	environmental	primary
+MCR-2	Moraxella pluranimalium	Moraxella	direct_genus_token	Moraxella	host_associated	primary	116	0.3036649214659686	host_associated	primary
+QnrB	C. freundii	Citrobacter	abbreviation_resolved_via_unique_epithet	freundii	mixed	primary	612	0.20427236315086783	environmental	low_evidence
+QnrA	Shewanella algae	Shewanella	direct_genus_token	Shewanella	mixed	primary	242	0.22511627906976744	environmental	primary
+QnrE	Enterobacter spp./E. mori	Enterobacter	direct_genus_token	Enterobacter	host_associated	primary	2465	0.2353896103896104	mixed	primary
+OqxAB	K. pneumoniae	Enterobacter	abbreviation_expanded_via_table_context	read as 'Enterobacter pneumoniae' (nearest preceding unabbreviated genus; epithet confirmed in GTDB)	host_associated	primary	2465	0.2353896103896104	mixed	primary
+FosA1	E. cloacae/Enterobacter spp.b	Enterobacter	direct_genus_token	Enterobacter	host_associated	primary	2465	0.2353896103896104	mixed	primary
+FosA5/6	K. pneumoniae	Enterobacter	abbreviation_expanded_via_table_context	read as 'Enterobacter pneumoniae' (nearest preceding unabbreviated genus; epithet confirmed in GTDB)	host_associated	primary	2465	0.2353896103896104	mixed	primary
+FosA3/4	Kluyvera georgiana	Kluyvera	direct_genus_token	Kluyvera	mixed	primary	19	0.14393939393939395	host_associated	low_evidence
+FosA8	Leclercia adecarboxylata	Enterobacter	r232_ncbi_organism_name_mapping	367 R232 genomes with ncbi_organism_name exactly 'Leclercia adecarboxylata' are all classified g__Enterobacter (predominant species s__Enterobacter adecarboxylatus, 316/367); basis field: ncbi_organism_name -> gtdb_taxonomy	host_associated	primary	2465	0.2353896103896104	mixed	primary

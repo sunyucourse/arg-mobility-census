@@ -1,0 +1,216 @@
+Table S12 | Background calibration (descriptive, not a headline criterion; 100 random-CDS draws per genome, seed 20261117). Block 1: per-genome fold summarized by lineage x ecological category. Block 2: per-genome values; note column records exclusion reasons (no evaluable hits; random positivity 0).													
+													
+Block 1 | By lineage x category													
+level	lineage	category	n_genomes	median_fold	Q1	Q3							
+lineage_x_category	gram_negative	environmental	25	0	0	0							
+lineage_x_category	gram_negative	host_associated	16	0	0	0.4562							
+lineage_x_category	gram_negative	mixed	20	0	0	1.7271							
+lineage_x_category	gram_negative	unknown	18	0.567	0	5.1393							
+lineage_x_category	gram_positive	environmental	22	0	0	0							
+lineage_x_category	gram_positive	host_associated	16	0	0	5.819							
+lineage_x_category	gram_positive	mixed	14	0	0	0							
+lineage_x_category	gram_positive	unknown	16	0	0	0							
+overall	ALL	ALL	147	0	0	0.1739							
+													
+Block 2 | Per genome (200 genomes)													
+acc	genome_id	lineage	category	aq_tier	genus	n_evaluable_hits	hit_positivity	n_nonhit_cds	n_draw	n_valid_draws	random_positivity	fold	note
+GCA_000307305.1	GB_GCA_000307305.1	gram_negative	unknown	high_contig	B14	6	0	3538	6	100	0.084667	0	
+GCA_002309805.1	GB_GCA_002309805.1	gram_negative	host_associated	high_contig	UBA1189	2	0	2460	2	86	0.011628	0	
+GCA_009379955.1	GB_GCA_009379955.1	gram_positive	unknown	high_contig	WHST01	0		6544	0	0			无可判定命中或无可用非命中基因
+GCA_012517145.1	GB_GCA_012517145.1	gram_positive	unknown	high_contig	RZYP01	0		2559	0	0			无可判定命中或无可用非命中基因
+GCA_012519695.1	GB_GCA_012519695.1	gram_positive	host_associated	high_contig	Petralouisia	0		3169	0	0			无可判定命中或无可用非命中基因
+GCA_012521175.1	GB_GCA_012521175.1	gram_positive	unknown	high_contig	Defluviitalea	0		2182	0	0			无可判定命中或无可用非命中基因
+GCA_012729505.1	GB_GCA_012729505.1	gram_positive	unknown	high_contig	JAAYDA01	1	0	2324	1	58	0.051724	0	
+GCA_016428915.1	GB_GCA_016428915.1	gram_negative	mixed	high_contig	Pandoraea	0		6021	0	0			无可判定命中或无可用非命中基因
+GCA_017501665.1	GB_GCA_017501665.1	gram_negative	host_associated	high_contig	CAZU01	0		1734	0	0			无可判定命中或无可用非命中基因
+GCA_018381885.1	GB_GCA_018381885.1	gram_negative	host_associated	high_contig	Haemophilus_D	0		2008	0	0			无可判定命中或无可用非命中基因
+GCA_018711205.1	GB_GCA_018711205.1	gram_positive	unknown	high_contig	Avamphibacillus	18	1	2170	18	98	0.215914	4.631484	
+GCA_019056595.1	GB_GCA_019056595.1	gram_negative	unknown	low_contig	Pectobacterium	5	0.6	4445	5	100	0.4	1.5	
+GCA_019638705.1	GB_GCA_019638705.1	gram_negative	mixed	high_contig	Aurantibacillus	1	0	2958	1	70	0.085714	0	
+GCA_023384025.1	GB_GCA_023384025.1	gram_negative	unknown	high_contig	34-65-8	12	1	3273	12	62	0.424731	2.35443	
+GCA_023386235.1	GB_GCA_023386235.1	gram_negative	mixed	high_contig	Haoranjiania	0		2801	0	0			无可判定命中或无可用非命中基因
+GCA_023412915.1	GB_GCA_023412915.1	gram_positive	host_associated	low_contig	JAEYOM01	3	0	3439	3	100	0.01	0	
+GCA_023435745.1	GB_GCA_023435745.1	gram_positive	host_associated	low_contig	JAEYRF01	2	0	3013	2	100	0.04	0	
+GCA_023898785.1	GB_GCA_023898785.1	gram_negative	mixed	low_contig	TMED27	2	1	2195	2	100	0.37	2.702703	
+GCA_025997415.1	GB_GCA_025997415.1	gram_negative	host_associated	high_contig	JAIRKM01	0		2480	0	0			无可判定命中或无可用非命中基因
+GCA_028686565.1	GB_GCA_028686565.1	gram_positive	unknown	high_contig	JAQUBU01	0		2487	0	0			无可判定命中或无可用非命中基因
+GCA_031407765.1	GB_GCA_031407765.1	gram_negative	unknown	high_contig	JBDSLU01	0		6593	0	0			无可判定命中或无可用非命中基因
+GCA_034927505.1	GB_GCA_034927505.1	gram_positive	unknown	low_contig	RUG100	0		2017	0	0			无可判定命中或无可用非命中基因
+GCA_035328385.1	GB_GCA_035328385.1	gram_negative	mixed	high_contig	Nitrospira_C	0		3397	0	0			无可判定命中或无可用非命中基因
+GCA_035590735.1	GB_GCA_035590735.1	gram_positive	environmental	low_contig	Rossellomorea	1	0	4497	1	99	0		随机阳性率为 0，倍数无定义
+GCA_036263035.1	GB_GCA_036263035.1	gram_positive	unknown	high_contig	JAICYJ01	0		3295	0	0			无可判定命中或无可用非命中基因
+GCA_036563955.1	GB_GCA_036563955.1	gram_positive	mixed	high_contig	DTU069	0		2138	0	0			无可判定命中或无可用非命中基因
+GCA_036569285.1	GB_GCA_036569285.1	gram_positive	environmental	high_contig	Streptomyces	1	0	9796	1	14	0.285714	0	
+GCA_037145635.1	GB_GCA_037145635.1	gram_negative	unknown	low_contig	JAATFS01	2	0	3681	2	99	0.030303	0	
+GCA_038244615.1	GB_GCA_038244615.1	gram_positive	mixed	high_contig	Mycobacterium	1	0	5505	1	68	0.088235	0	
+GCA_039583695.1	GB_GCA_039583695.1	gram_positive	unknown	high_contig	JAVKSL01	0		3322	0	0			无可判定命中或无可用非命中基因
+GCA_040385335.1	GB_GCA_040385335.1	gram_negative	mixed	high_contig	Cellvibrio	0		4676	0	0			无可判定命中或无可用非命中基因
+GCA_040391135.1	GB_GCA_040391135.1	gram_negative	unknown	high_contig	G025836975	2	0	3511	2	89	0.02809	0	
+GCA_041773075.1	GB_GCA_041773075.1	gram_negative	host_associated	high_contig	Moraxella	0		2578	0	0			无可判定命中或无可用非命中基因
+GCA_051880235.1	GB_GCA_051880235.1	gram_positive	host_associated	high_contig	Acetatifactor	0		2546	0	0			无可判定命中或无可用非命中基因
+GCA_051919905.1	GB_GCA_051919905.1	gram_negative	environmental	low_contig	Aeromonas	31	0	4318	31	100	0.313778	0	
+GCA_900752095.1	GB_GCA_900752095.1	gram_positive	host_associated	high_contig	CAG-273	0		1658	0	0			无可判定命中或无可用非命中基因
+GCA_902363445.1	GB_GCA_902363445.1	gram_positive	host_associated	low_contig	Lientehia	23	0	2872	23	100	0.009997	0	
+GCA_902789415.1	GB_GCA_902789415.1	gram_negative	host_associated	high_contig	Prevotella	0		2675	0	0			无可判定命中或无可用非命中基因
+GCA_905215845.1	GB_GCA_905215845.1	gram_positive	host_associated	high_contig	CAG-269	0		1636	0	0			无可判定命中或无可用非命中基因
+GCA_905373425.1	GB_GCA_905373425.1	gram_negative	unknown	high_contig	CAJPST01	0		2017	0	0			无可判定命中或无可用非命中基因
+GCA_910579935.1	GB_GCA_910579935.1	gram_positive	host_associated	high_contig	Kineothrix	0		3714	0	0			无可判定命中或无可用非命中基因
+GCA_946221975.1	GB_GCA_946221975.1	gram_positive	host_associated	high_contig	Epidermidibacterium	0		2489	0	0			无可判定命中或无可用非命中基因
+GCA_963519235.1	GB_GCA_963519235.1	gram_positive	host_associated	high_contig	Anaerotruncus	2	0	2764	2	82	0.073171	0	
+GCA_963519305.1	GB_GCA_963519305.1	gram_negative	host_associated	high_contig	Ewingella	25	0	4303	25	100	0.113677	0	
+GCA_963524345.1	GB_GCA_963524345.1	gram_positive	host_associated	high_contig	Streptococcus	0		1886	0	0			无可判定命中或无可用非命中基因
+GCA_963532425.1	GB_GCA_963532425.1	gram_negative	unknown	low_contig	CAUSKK01	0		2036	0	0			无可判定命中或无可用非命中基因
+GCA_963698955.1	GB_GCA_963698955.1	gram_positive	unknown	low_contig	DASPTB01	1	0	3126	1	87	0.034483	0	
+GCA_963699675.1	GB_GCA_963699675.1	gram_positive	environmental	low_contig	Palsa-465	2	0	5169	2	98	0.020408	0	
+GCA_963703125.1	GB_GCA_963703125.1	gram_negative	unknown	low_contig	MFD04716-140	2	0	3705	2	100	0.01	0	
+GCA_963707515.1	GB_GCA_963707515.1	gram_positive	environmental	low_contig	Sva-07	1	0	3754	1	96	0.052083	0	
+GCA_963723395.1	GB_GCA_963723395.1	gram_positive	unknown	low_contig	DATFQI01	1	0	6168	1	88	0.034091	0	
+GCA_963728765.1	GB_GCA_963728765.1	gram_positive	unknown	low_contig	AC-32	1	0	3482	1	97	0.030928	0	
+GCA_963746755.1	GB_GCA_963746755.1	gram_positive	mixed	low_contig	Mycobacterium	2	0	4945	2	100	0.185	0	
+GCA_963774155.1	GB_GCA_963774155.1	gram_positive	unknown	low_contig	DASSUW01	1	0	5427	1	92	0		随机阳性率为 0，倍数无定义
+GCA_963782965.1	GB_GCA_963782965.1	gram_positive	unknown	low_contig	CAWALV01	1	0	3355	1	99	0.040404	0	
+GCA_963788115.1	GB_GCA_963788115.1	gram_positive	unknown	low_contig	CAWBFD01	1	0	3802	1	98	0.020408	0	
+GCA_963791425.1	GB_GCA_963791425.1	gram_positive	unknown	low_contig	DATBLE01	1	0	3658	1	96	0.052083	0	
+GCA_963807945.1	GB_GCA_963807945.1	gram_positive	unknown	low_contig	JBBQER01	1	0	5582	1	98	0.010204	0	
+GCA_963815665.1	GB_GCA_963815665.1	gram_positive	unknown	low_contig	DASUPK01	1	0	3314	1	83	0.012048	0	
+GCA_963822595.1	GB_GCA_963822595.1	gram_negative	unknown	low_contig	CAVRUH01	4	0	2789	4	100	0.0575	0	
+GCA_963825505.1	GB_GCA_963825505.1	gram_positive	unknown	low_contig	JBBQSN01	1	0	3754	1	89	0.033708	0	
+GCA_963828015.1	GB_GCA_963828015.1	gram_positive	unknown	low_contig	CAVPUA01	1	1	3436	1	97	0.051546	19.4	
+GCA_963840275.1	GB_GCA_963840275.1	gram_positive	environmental	low_contig	Actinophytocola	2	0	7973	2	100	0.045	0	
+GCA_963843125.1	GB_GCA_963843125.1	gram_positive	mixed	low_contig	Mycobacterium	2	0	5847	2	100	0.035	0	
+GCA_964016415.1	GB_GCA_964016415.1	gram_negative	unknown	low_contig	Erwinia_F	6	0.166667	3587	6	100	0.479333	0.347705	
+GCA_964293305.1	GB_GCA_964293305.1	gram_negative	unknown	high_contig	CALAGJ01	0		3098	0	0			无可判定命中或无可用非命中基因
+GCA_964513715.1	GB_GCA_964513715.1	gram_positive	mixed	high_contig	Gordonia	0		3618	0	0			无可判定命中或无可用非命中基因
+GCA_964576225.1	GB_GCA_964576225.1	gram_positive	host_associated	high_contig	SZUA-584	0		3706	0	0			无可判定命中或无可用非命中基因
+GCA_965720825.1	GB_GCA_965720825.1	gram_negative	mixed	high_contig	Chryseobacterium	0		4954	0	0			无可判定命中或无可用非命中基因
+GCF_000172175.1	RS_GCF_000172175.1	gram_negative	host_associated	low_contig	Bacteroides	6	0.166667	4744	6	100	0.091333	1.824818	
+GCF_000236165.1	RS_GCF_000236165.1	gram_negative	mixed	low_contig	Legionella	2	0	3501	2	100	0.03	0	
+GCF_000333355.1	RS_GCF_000333355.1	gram_negative	mixed	high_contig	Chryseobacterium	1	0	4346	1	10	0.2	0	
+GCF_000383235.1	RS_GCF_000383235.1	gram_positive	environmental	high_contig	Bacillus_A	0		4440	0	0			无可判定命中或无可用非命中基因
+GCF_000429525.1	RS_GCF_000429525.1	gram_positive	unknown	high_contig	Alicyclobacillus_A	2	0	3463	2	95	0.410526	0	
+GCF_000430685.1	RS_GCF_000430685.1	gram_positive	unknown	high_contig	Tuberibacillus	1	0	3232	1	63	0.174603	0	
+GCF_000439085.1	RS_GCF_000439085.1	gram_negative	host_associated	low_contig	Leminorella	1	0	3780	1	91	0.043956	0	
+GCF_000463155.2	RS_GCF_000463155.2	gram_negative	unknown	high_contig	Siccibacter	16	0	3952	16	100	0.02741	0	
+GCF_000711895.1	RS_GCF_000711895.1	gram_negative	mixed	high_contig	Photorhabdus	2	1	4316	2	98	0.826531	1.209877	
+GCF_000735695.2	RS_GCF_000735695.2	gram_negative	mixed	high_contig	Kaistella	1	0	2793	1	78	0.358974	0	
+GCF_000754765.1	RS_GCF_000754765.1	gram_negative	unknown	high_contig	Pectobacterium	5	0.2	4601	5	100	0.395167	0.506116	
+GCF_000816305.1	RS_GCF_000816305.1	gram_negative	host_associated	low_contig	Campylobacter_D	5	0	1895	5	100	0.022	0	
+GCF_000982415.1	RS_GCF_000982415.1	gram_negative	mixed	high_contig	Kiloniella	0		4029	0	0			无可判定命中或无可用非命中基因
+GCF_001042715.1	RS_GCF_001042715.1	gram_positive	mixed	low_contig	Andreesenella	1	0	3936	1	99	0.161616	0	
+GCF_001075875.1	RS_GCF_001075875.1	gram_positive	host_associated	high_contig	Streptococcus	16	1	2124	16	99	0.13001	7.691691	
+GCF_001423485.1	RS_GCF_001423485.1	gram_positive	mixed	low_contig	Microbacterium	3	0	3750	3	100	0.01	0	
+GCF_001458315.1	RS_GCF_001458315.1	gram_negative	unknown	low_contig	Thalassobacter	0		3599	0	0			无可判定命中或无可用非命中基因
+GCF_001552355.1	RS_GCF_001552355.1	gram_positive	mixed	high_contig	Microbacterium	0		3906	0	0			无可判定命中或无可用非命中基因
+GCF_001553405.1	RS_GCF_001553405.1	gram_positive	host_associated	low_contig	Megasphaera	0		1457	0	0			无可判定命中或无可用非命中基因
+GCF_001618085.1	RS_GCF_001618085.1	gram_negative	host_associated	high_contig	Neisseria	1	0	2314	1	73	0.041096	0	
+GCF_001642575.1	RS_GCF_001642575.1	gram_negative	unknown	high_contig	Xanthomonas	2	1	4408	2	99	0.10101	9.9	
+GCF_001650405.1	RS_GCF_001650405.1	gram_positive	mixed	high_contig	Microbacterium	0		3477	0	0			无可判定命中或无可用非命中基因
+GCF_001813675.1	RS_GCF_001813675.1	gram_positive	host_associated	high_contig	Streptococcus	13	0.076923	2105	13	100	0.075016	1.025423	
+GCF_001905445.1	RS_GCF_001905445.1	gram_positive	environmental	low_contig	Streptomyces	2	0	6743	2	100	0.06	0	
+GCF_002003465.1	RS_GCF_002003465.1	gram_positive	unknown	high_contig	Caenibacillus	2	0	3302	2	93	0.354839	0	
+GCF_002086275.1	RS_GCF_002086275.1	gram_positive	mixed	high_contig	Mycobacterium	3	0	6164	3	94	0.042553	0	
+GCF_002140175.1	RS_GCF_002140175.1	gram_positive	host_associated	high_contig	Enterococcus_B	2	0	2808	2	100	0.34	0	
+GCF_002237445.1	RS_GCF_002237445.1	gram_negative	host_associated	low_contig	Neisseria	1	0	2288	1	100	0.14	0	
+GCF_002269255.1	RS_GCF_002269255.1	gram_negative	mixed	low_contig	Klebsiella	977	0.975435	5715	977	100	0.253651	3.845583	
+GCF_002874965.1	RS_GCF_002874965.1	gram_negative	environmental	low_contig	Aquipseudomonas	2	0	6280	2	100	0.035	0	
+GCF_002902965.1	RS_GCF_002902965.1	gram_negative	environmental	low_contig	Paraburkholderia	12	0.916667	10494	12	100	0.273788	3.348091	
+GCF_002999135.1	RS_GCF_002999135.1	gram_negative	host_associated	low_contig	Capnocytophaga	36	0	2662	36	100	0.084813	0	
+GCF_003019275.1	RS_GCF_003019275.1	gram_positive	host_associated	low_contig	Staphylococcus	1	0	2051	1	100	0.06	0	
+GCF_003265305.2	RS_GCF_003265305.2	gram_negative	host_associated	low_contig	Alloprevotella	5	1	2366	5	100	0.156333	6.396588	
+GCF_003426775.1	RS_GCF_003426775.1	gram_positive	environmental	high_contig	Allorhizocola	0		8485	0	0			无可判定命中或无可用非命中基因
+GCF_003687725.1	RS_GCF_003687725.1	gram_negative	host_associated	high_contig	Empedobacter	0		2724	0	0			无可判定命中或无可用非命中基因
+GCF_003700275.1	RS_GCF_003700275.1	gram_negative	environmental	high_contig	Aquipseudomonas	2	0	5258	2	92	0.016304	0	
+GCF_003935425.1	RS_GCF_003935425.1	gram_negative	environmental	low_contig	Aquipseudomonas	3	0	4903	3	100	0.006667	0	
+GCF_004119445.1	RS_GCF_004119445.1	gram_negative	mixed	high_contig	Chryseobacterium	30	0	4773	30	100	0.054113	0	
+GCF_004121055.1	RS_GCF_004121055.1	gram_negative	host_associated	low_contig	Bordetella_C	2	0	5705	2	100	0.005	0	
+GCF_004137795.1	RS_GCF_004137795.1	gram_negative	unknown	low_contig	Pectobacterium	134	0.970149	4432	134	100	0.159891	6.067572	
+GCF_004211955.1	RS_GCF_004211955.1	gram_negative	mixed	high_contig	Escherichia	24	0.166667	4414	24	100	0.102703	1.622802	
+GCF_004331485.1	RS_GCF_004331485.1	gram_positive	environmental	low_contig	Kribbella	1	0	8598	1	100	0.03	0	
+GCF_004349065.1	RS_GCF_004349065.1	gram_positive	environmental	high_contig	Jiangella	2	0	6422	2	93	0.043011	0	
+GCF_006124995.1	RS_GCF_006124995.1	gram_negative	environmental	high_contig	Vibrio	2	0	4063	2	94	0.324468	0	
+GCF_006352475.1	RS_GCF_006352475.1	gram_negative	mixed	low_contig	Acinetobacter	1	1	3755	1	99	0.282828	3.535714	
+GCF_007677725.1	RS_GCF_007677725.1	gram_negative	environmental	high_contig	Aquipseudomonas	2	0	4604	2	99	0.020202	0	
+GCF_008274805.1	RS_GCF_008274805.1	gram_negative	mixed	low_contig	Oryzomicrobium	2	0	3125	2	100	0.025	0	
+GCF_008807415.1	RS_GCF_008807415.1	gram_negative	mixed	low_contig	Pseudomonas	8	0	6540	8	100	0.029107	0	
+GCF_009496155.1	RS_GCF_009496155.1	gram_positive	host_associated	low_contig	Streptococcus	24	0.666667	2107	24	100	0.233718	2.852436	
+GCF_009711095.1	RS_GCF_009711095.1	gram_negative	unknown	high_contig	Intestinirhabdus	15	0.133333	4500	15	100	0.212354	0.627882	
+GCF_009746625.1	RS_GCF_009746625.1	gram_positive	mixed	high_contig	Caproicibacter	1	1	3910	1	62	0.129032	7.75	
+GCF_013116765.2	RS_GCF_013116765.2	gram_negative	environmental	low_contig	Achromobacter	2	0	5825	2	100	0.04	0	
+GCF_013133775.1	RS_GCF_013133775.1	gram_negative	host_associated	low_contig	Taylorella	15	1	2113	15	100	0.045905	21.784074	
+GCF_013167895.1	RS_GCF_013167895.1	gram_positive	environmental	low_contig	Streptomyces	3	0	6028	3	100	0.083333	0	
+GCF_014174475.1	RS_GCF_014174475.1	gram_negative	environmental	low_contig	Aquipseudomonas	3	0	4143	3	100	0.018333	0	
+GCF_014199265.1	RS_GCF_014199265.1	gram_negative	mixed	high_contig	Brucella	4	0	4482	4	100	0.045833	0	
+GCF_014203365.1	RS_GCF_014203365.1	gram_positive	environmental	low_contig	Actinoalloteichus_A	1	0	5287	1	99	0		随机阳性率为 0，倍数无定义
+GCF_014268745.2	RS_GCF_014268745.2	gram_negative	environmental	low_contig	Aquipseudomonas	3	0	5426	3	100	0.088333	0	
+GCF_014288065.1	RS_GCF_014288065.1	gram_positive	host_associated	low_contig	Ruminococcoides	1	0	2330	1	94	0.053191	0	
+GCF_016862935.1	RS_GCF_016862935.1	gram_positive	environmental	high_contig	Plantactinospora	4	0	8389	4	99	0.117003	0	
+GCF_016894345.1	RS_GCF_016894345.1	gram_negative	unknown	low_contig	Paralysiella	31	1	2810	31	100	0.496452	2.014295	
+GCF_017676345.1	RS_GCF_017676345.1	gram_positive	environmental	high_contig	Streptomyces	1	0	7131	1	88	0.022727	0	
+GCF_017876545.1	RS_GCF_017876545.1	gram_positive	mixed	low_contig	Brachybacterium	1	0	4433	1	100	0.12	0	
+GCF_018502625.1	RS_GCF_018502625.1	gram_negative	environmental	low_contig	Aquipseudomonas	4	0	5963	4	100	0.03	0	
+GCF_019127135.1	RS_GCF_019127135.1	gram_negative	host_associated	high_contig	Prevotella	15	1	3304	15	100	0.104476	9.571592	
+GCF_019145195.1	RS_GCF_019145195.1	gram_negative	environmental	high_contig	Aquipseudomonas	4	0	5128	4	100	0.021667	0	
+GCF_020687695.1	RS_GCF_020687695.1	gram_negative	mixed	low_contig	Pusillimonas_C	1	0	3211	1	91	0.087912	0	
+GCF_021245985.1	RS_GCF_021245985.1	gram_negative	environmental	high_contig	Flavobacterium	2	0	4323	2	99	0.040404	0	
+GCF_021531715.1	RS_GCF_021531715.1	gram_positive	host_associated	low_contig	Hominenteromicrobium	23	1	2376	23	100	0.029084	34.383342	
+GCF_021556395.1	RS_GCF_021556395.1	gram_negative	environmental	low_contig	Acuticoccus	1	0	5102	1	93	0.086022	0	
+GCF_022348085.1	RS_GCF_022348085.1	gram_positive	mixed	high_contig	Mycobacterium	0		5878	0	0			无可判定命中或无可用非命中基因
+GCF_022568815.1	RS_GCF_022568815.1	gram_negative	environmental	high_contig	Undibacterium	7	0	5727	7	100	0.046667	0	
+GCF_023472875.1	RS_GCF_023472875.1	gram_negative	host_associated	high_contig	Neisseria	0		2176	0	0			无可判定命中或无可用非命中基因
+GCF_024448695.1	RS_GCF_024448695.1	gram_negative	environmental	high_contig	Stutzerimonas	1	0	3477	1	81	0.061728	0	
+GCF_024757985.1	RS_GCF_024757985.1	gram_positive	mixed	low_contig	Cellulomonas_A	1	0	4285	1	100	0.03	0	
+GCF_025499515.1	RS_GCF_025499515.1	gram_negative	environmental	high_contig	Flavobacterium	0		2833	0	0			无可判定命中或无可用非命中基因
+GCF_025643275.1	RS_GCF_025643275.1	gram_negative	host_associated	low_contig	Moraxella	10	0	1919	10	100	0.110667	0	
+GCF_028621895.1	RS_GCF_028621895.1	gram_negative	mixed	low_contig	Acinetobacter	1	0	2425	1	100	0.14	0	
+GCF_028736155.1	RS_GCF_028736155.1	gram_negative	environmental	low_contig	Flavobacterium	2	0	4642	2	100	0.025	0	
+GCF_029543085.1	RS_GCF_029543085.1	gram_negative	environmental	low_contig	Aquipseudomonas	3	0	5805	3	100	0.126667	0	
+GCF_030690345.1	RS_GCF_030690345.1	gram_negative	environmental	low_contig	Alishewanella	2	0	3967	2	100	0.025	0	
+GCF_030816235.1	RS_GCF_030816235.1	gram_positive	mixed	low_contig	Microbacterium	1	0	3586	1	100	0		随机阳性率为 0，倍数无定义
+GCF_031199965.1	RS_GCF_031199965.1	gram_positive	mixed	low_contig	Fontibacillus	5	0	6277	5	100	0.1625	0	
+GCF_031845665.1	RS_GCF_031845665.1	gram_positive	environmental	high_contig	Streptomyces	2	0.5	9636	2	90	0.233333	2.142857	
+GCF_031988965.1	RS_GCF_031988965.1	gram_positive	mixed	high_contig	Microbacterium	0		3747	0	0			无可判定命中或无可用非命中基因
+GCF_035666175.1	RS_GCF_035666175.1	gram_negative	unknown	low_contig	Riemerella	38	0	2569	38	100	0.808158	0	
+GCF_035697385.1	RS_GCF_035697385.1	gram_positive	mixed	high_contig	Mycobacterium	0		6295	0	0			无可判定命中或无可用非命中基因
+GCF_036375055.1	RS_GCF_036375055.1	gram_positive	unknown	high_contig	Umezawaea	1	0	8403	1	65	0.030769	0	
+GCF_036857595.1	RS_GCF_036857595.1	gram_positive	environmental	high_contig	Streptomyces	2	0	6926	2	100	0.045	0	
+GCF_037861325.1	RS_GCF_037861325.1	gram_negative	unknown	low_contig	Riemerella	23	0.695652	2113	23	100	0.069362	10.029286	
+GCF_039581485.1	RS_GCF_039581485.1	gram_negative	mixed	low_contig	Burkholderia	7	0	7578	7	100	0.056119	0	
+GCF_040095835.1	RS_GCF_040095835.1	gram_positive	host_associated	low_contig	Flavonifractor	34	0	2703	34	100	0.031281	0	
+GCF_040296705.1	RS_GCF_040296705.1	gram_positive	environmental	high_contig	Streptomyces	3	0.333333	7017	3	99	0.107744	3.09375	
+GCF_040529335.1	RS_GCF_040529335.1	gram_positive	environmental	low_contig	Streptomyces	2	0	7681	2	100	0.035	0	
+GCF_040544675.1	RS_GCF_040544675.1	gram_negative	environmental	high_contig	Variovorax	4	0	5388	4	100	0.016667	0	
+GCF_040637635.1	RS_GCF_040637635.1	gram_positive	environmental	high_contig	Streptomyces	4	0	7084	4	100	0.021667	0	
+GCF_040641015.1	RS_GCF_040641015.1	gram_positive	environmental	high_contig	Streptomyces	2	0	8332	2	99	0.070707	0	
+GCF_040644655.1	RS_GCF_040644655.1	gram_positive	environmental	high_contig	Streptomyces	2	0	7662	2	99	0.10101	0	
+GCF_040812015.1	RS_GCF_040812015.1	gram_negative	unknown	high_contig	JBFNXJ01	44	1	4114	44	100	0.062022	16.123243	
+GCF_041438865.1	RS_GCF_041438865.1	gram_positive	environmental	low_contig	Streptomyces	5	0	7603	5	100	0.1285	0	
+GCF_042726155.1	RS_GCF_042726155.1	gram_positive	mixed	low_contig	Leucobacter	1	0	3017	1	98	0		随机阳性率为 0，倍数无定义
+GCF_042746015.1	RS_GCF_042746015.1	gram_positive	environmental	high_contig	Streptomyces	1	0	6964	1	77	0.051948	0	
+GCF_042888725.1	RS_GCF_042888725.1	gram_positive	environmental	low_contig	Streptomyces	4	0	7815	4	100	0.045	0	
+GCF_043203755.1	RS_GCF_043203755.1	gram_positive	environmental	low_contig	Streptomyces	4	0.25	7604	4	100	0.13	1.923077	
+GCF_044542795.1	RS_GCF_044542795.1	gram_positive	mixed	low_contig	Microbacterium	1	0	3366	1	96	0.010417	0	
+GCF_046114465.1	RS_GCF_046114465.1	gram_negative	mixed	low_contig	Brevundimonas	38	1	2846	38	100	0.057468	17.40099	
+GCF_047918655.1	RS_GCF_047918655.1	gram_negative	environmental	high_contig	Erwinia	3	0	4199	3	100	0.166667	0	
+GCF_047975165.1	RS_GCF_047975165.1	gram_positive	mixed	high_contig	Mycobacterium	0		3217	0	0			无可判定命中或无可用非命中基因
+GCF_049707175.1	RS_GCF_049707175.1	gram_positive	host_associated	high_contig	Pseudoclavibacter	1	0	3448	1	79	0.025316	0	
+GCF_050296195.1	RS_GCF_050296195.1	gram_negative	unknown	high_contig	Gynuella	5	1	4979	5	100	0.076833	13.015184	
+GCF_050320365.1	RS_GCF_050320365.1	gram_positive	host_associated	low_contig	Bifidobacterium	17	0.941176	1226	17	100	0.09452	9.957473	
+GCF_050496705.1	RS_GCF_050496705.1	gram_negative	mixed	low_contig	Chryseobacterium	2	0	3876	2	100	0.005	0	
+GCF_050696275.1	RS_GCF_050696275.1	gram_negative	environmental	high_contig	Flavobacterium	2	0	3369	2	91	0.016484	0	
+GCF_051055415.1	RS_GCF_051055415.1	gram_negative	mixed	low_contig	Motilimonas	2	0	4258	2	100	0.185	0	
+GCF_900090265.1	RS_GCF_900090265.1	gram_positive	environmental	low_contig	Micromonospora	1	0	5899	1	100	0.03	0	
+GCF_900096945.1	RS_GCF_900096945.1	gram_positive	mixed	high_contig	Anaerobium	44	0.977273	4066	44	100	0.078702	12.417353	
+GCF_900101995.1	RS_GCF_900101995.1	gram_negative	unknown	low_contig	Riemerella	0		2114	0	0			无可判定命中或无可用非命中基因
+GCF_900106785.1	RS_GCF_900106785.1	gram_negative	host_associated	low_contig	Alloprevotella	5	0	2701	5	100	0.325667	0	
+GCF_900110815.1	RS_GCF_900110815.1	gram_positive	host_associated	low_contig	Aliicoccus	4	1	2050	4	100	0.1925	5.194805	
+GCF_900182985.1	RS_GCF_900182985.1	gram_negative	environmental	low_contig	Aquipseudomonas	3	0	5820	3	100	0.013333	0	
+GCF_900187065.1	RS_GCF_900187065.1	gram_positive	mixed	low_contig	Mycobacterium	1	0	4663	1	99	0.141414	0	
+GCF_900290275.1	RS_GCF_900290275.1	gram_negative	host_associated	low_contig	Prevotella	12	0	3351	12	100	0.282955	0	
+GCF_900451175.1	RS_GCF_900451175.1	gram_negative	host_associated	low_contig	Neisseria	1	0	2318	1	95	0.178947	0	
+GCF_900460525.1	RS_GCF_900460525.1	gram_negative	mixed	low_contig	Yersinia	11	0.454545	4218	11	100	0.222838	2.039799	
+GCF_900496975.1	RS_GCF_900496975.1	gram_negative	environmental	high_contig	Achromobacter	2	0	6463	2	97	0.015464	0	
+GCF_902460355.1	RS_GCF_902460355.1	gram_positive	host_associated	low_contig	Streptococcus	16	1	1981	16	100	0.047432	21.082709	
+GCF_902859745.1	RS_GCF_902859745.1	gram_negative	environmental	high_contig	Achromobacter	61	0	5845	61	100	0.013846	0	
+GCF_945952365.1	RS_GCF_945952365.1	gram_negative	host_associated	high_contig	Cetobacterium_A	0		2333	0	0			无可判定命中或无可用非命中基因
+GCF_963522475.1	RS_GCF_963522475.1	gram_positive	host_associated	low_contig	Veillonella	0		1871	0	0			无可判定命中或无可用非命中基因
+GCF_965295185.1	RS_GCF_965295185.1	gram_positive	mixed	low_contig	Mycobacterium	1	0	6331	1	100	0.15	0	

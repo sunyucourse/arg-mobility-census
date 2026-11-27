@@ -1,0 +1,201 @@
+family	C1	C2	C3	missing_criterion	card_records	resfinder_records	total_records	tax_label	original_set	notes
+AAK beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ADC beta-lactamase with carbapenemase activity	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ADC beta-lactamases pending classification for carbapenemase activity	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	274	0	274	gram_negative_associated	False	no candidate mobility evidence retrieved
+AFM beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	5	0	5	gram_negative_associated	False	no candidate mobility evidence retrieved
+ALG11 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ALG6 beta-lactamases	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ALI beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+AMM beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: published evidence non-mobile)	2	0	2	undetermined	False	published evidence indicates non-mobile / vertically inherited
+AMZ beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: published evidence non-mobile)	1	0	1	undetermined	False	published evidence indicates non-mobile / vertically inherited
+ANA beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+AQU beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	3	0	3	gram_negative_associated	False	no candidate mobility evidence retrieved
+ARL Beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	6	0	6	gram_positive_associated	False	no candidate mobility evidence retrieved
+ASU1 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ATP-binding cassette (ABC) antibiotic efflux pump;antibiotic efflux regulatory protein	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+ATP-binding cassette (ABC) antibiotic efflux pump;antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+ATP-binding cassette (ABC) antibiotic efflux pump;antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ATP-binding cassette (ABC) antibiotic efflux pump;major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+AXC beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	8	0	8	gram_negative_associated	False	no candidate mobility evidence retrieved
+B3SU1 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+B3SU2 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+BAT Beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+BCL Beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+BJP beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+BMHC beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+BOR beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+BPU Beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+BSU beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+BUT beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+Bah amidohydrolase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+BlaA beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+BlaZ beta-lactamase;gene modulating beta-lactam resistance	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CAR beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CAU beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CBP beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CDA beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CDD beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+CGA beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+CHM beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CIA beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	4	0	4	gram_negative_associated	False	no candidate mobility evidence retrieved
+CIM beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CMA beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+CPS beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CRD3 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CRH beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	3	0	3	undetermined	False	no candidate mobility evidence retrieved
+CRP beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CSA beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+CSP beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CVI beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+CblA beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+CepS beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+DHT2 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+DYB beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+EAM beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+EC beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	8	0	8	gram_negative_associated	False	no candidate mobility evidence retrieved
+ECF transporter S component	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ECM beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ECV beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+EFM beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ELM beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ESP beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+EVM beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+EXO beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+Edeine acetyltransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+FEZ beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+FIA beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+FPH beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+FTU beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+GIL beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+GMA beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+GRD23 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+GRD33 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+General Bacterial Porin with reduced permeability to beta-lactams	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+General Bacterial Porin with reduced permeability to beta-lactams;antibiotic efflux regulatory protein;resistance-nodulation-cell division (RND) antibiotic efflux pump	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	2	0	2	undetermined	False	candidate sentence is not mobility evidence for this family
+General Bacterial Porin with reduced permeability to peptide antibiotics	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+HBL beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+HER beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	7	0	7	gram_negative_associated	False	no candidate mobility evidence retrieved
+Intrinsic peptide antibiotic resistant Lps	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	2	0	2	undetermined	False	candidate sentence is not mobility evidence for this family
+KBL beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+L1 family beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+LAQ beta lactamase	True	False	True	C2 unsatisfied (E2 reviewed: published evidence non-mobile)	1	0	1	undetermined	False	published evidence indicates non-mobile / vertically inherited
+LEN beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	44	0	44	gram_negative_associated	False	candidate sentence is not mobility evidence for this family
+LHK beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	7	0	7	gram_negative_associated	False	no candidate mobility evidence retrieved
+LRG beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+LUS beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+Llm 23S ribosomal RNA methyltransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+MBL beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+MOC beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+MSI beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+MSI-OXA family beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+MUN beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+MYO beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+MYX beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+NWM beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+OHIO beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ORN beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	6	0	6	undetermined	False	no candidate mobility evidence retrieved
+ORR beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+OXA-12-like beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	11	0	11	gram_negative_associated	False	candidate sentence is not mobility evidence for this family
+OXA-679-like beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	7	0	7	gram_negative_associated	False	no candidate mobility evidence retrieved
+OXA-727-like beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+Outer Membrane Porin (Opr)	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+Outer Membrane Porin (Opr);antibiotic efflux regulatory protein;resistance-nodulation-cell division (RND) antibiotic efflux pump	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+PAC beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+PAD beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+PBP2-like beta-lactam resistant peptidoglycan transpeptidase;gene modulating beta-lactam resistance	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	3	0	3	gram_positive_associated	False	no candidate mobility evidence retrieved
+PDC beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	639	0	639	gram_negative_associated	False	no candidate mobility evidence retrieved
+PEN-A beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	35	0	35	gram_negative_associated	False	no candidate mobility evidence retrieved
+PEN-B beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	4	0	4	gram_negative_associated	False	no candidate mobility evidence retrieved
+PFM beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	4	0	4	undetermined	False	candidate sentence is not mobility evidence for this family
+PJM beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+PLA beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	6	0	6	undetermined	False	no candidate mobility evidence retrieved
+PLN beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+PNC beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	3	0	3	gram_negative_associated	False	no candidate mobility evidence retrieved
+PNGM beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+PRC beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: published evidence non-mobile)	1	0	1	undetermined	False	published evidence indicates non-mobile / vertically inherited
+PST beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+PSV beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+R39 beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+RAA beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+RAD beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+RASA beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+RCP beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+RSA beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+RSA2 beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+RSC1 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+RSD1	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+RSD2 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+RUB beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+RbpA bacterial RNA polymerase-binding protein	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+Rm3 family beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+SED beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	2	0	2	undetermined	False	candidate sentence is not mobility evidence for this family
+SFDC beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+SFH beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+SHD beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+SHN beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+SHW beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+SIE beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+SPN79 beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+SPR beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+SPS beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+SSA beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+STA beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+Serine/threonine kinases	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+Subclass B1 Vibrio cholerae varG beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+THIN-B beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+TRU beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+TTU beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+WUS beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: published evidence non-mobile)	1	0	1	undetermined	False	published evidence indicates non-mobile / vertically inherited
+YEM beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+YOC beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+YRC beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+ZOG beta-lactamase	True	False	True	C2 unsatisfied (no CARD-curated publication on record)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+alm glycyl carrier protein;polymyxin resistance operon	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+alm glycyltransferase;polymyxin resistance operon	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+ampC-type beta-lactamase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	3	0	3	gram_negative_associated	False	candidate sentence is not mobility evidence for this family
+antibiotic efflux regulatory protein;kdpDE	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	2	0	2	undetermined	False	candidate sentence is not mobility evidence for this family
+antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	4	0	4	cross_lineage	False	no candidate mobility evidence retrieved
+antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	3	0	3	gram_negative_associated	False	candidate sentence is not mobility evidence for this family
+antibiotic efflux regulatory protein;multidrug and toxic compound extrusion (MATE) transporter	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+antibiotic efflux regulatory protein;pmr phosphoethanolamine transferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	3	0	3	gram_negative_associated	False	no candidate mobility evidence retrieved
+antibiotic efflux regulatory protein;resistance-nodulation-cell division (RND) antibiotic efflux pump	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	18	0	18	gram_negative_associated	False	candidate sentence is not mobility evidence for this family
+antibiotic-resistant murA transferase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+blaF family beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+blaS	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+capreomycin phosphotransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+class A Bacillus anthracis Bla beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+class A Bacillus cereus Bc beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+class A LRA beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+class A Mycobacterium abscessus beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+class A Mycobacterium tuberculosis bla beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+class C LRA beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+class C LRA beta-lactamase;class D LRA beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+cpa acetyltransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+defensin resistant mprF	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	5	0	5	gram_positive_associated	False	no candidate mobility evidence retrieved
+fusidic acid inactivation enzyme	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+gimA family macrolide glycosyltransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+glycopeptide resistance gene cluster;vanK	True	False	True	C2 unsatisfied (E2 reviewed: published evidence non-mobile)	1	0	1	undetermined	False	published evidence indicates non-mobile / vertically inherited
+glycopeptide resistance gene cluster;vanU	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+glycopeptide resistance gene cluster;vanV	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+helicase-like RNA polymerase protection protein	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+intrinsic colistin resistant phosphoethanolamine transferase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	2	0	2	undetermined	False	candidate sentence is not mobility evidence for this family
+lipid A acyltransferase;polymyxin resistance operon	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+lipid A phosphatase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+metal transporters with antibiotic efflux	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+mgt macrolide glycotransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+multidrug and toxic compound extrusion (MATE) transporter	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	8	0	8	cross_lineage	False	candidate sentence is not mobility evidence for this family
+ole glycosyltransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+pmr phosphoethanolamine transferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	6	0	6	gram_negative_associated	False	no candidate mobility evidence retrieved
+rifampin glycosyltransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+rifampin monooxygenase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	3	0	3	gram_positive_associated	False	candidate sentence is not mobility evidence for this family
+rifampin phosphotransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+rifamycin-resistant beta-subunit of RNA polymerase (rpoB)	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	2	0	2	undetermined	False	candidate sentence is not mobility evidence for this family
+sal-type ABC-F protein	True	False	True	C2 unsatisfied (E3 targeted search: evidence indicates intrinsic/non-mobile)	5	0	5	gram_positive_associated	False	Sal-type ABC-F documented as intrinsic/common target-protection mediators in staphylococci (no mobility evidence)
+subclass B1 Bacillus anthracis Bla beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+subclass B1 Bacillus cereus Bc beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+subclass B3 LRA beta-lactamase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	8	0	8	undetermined	False	no candidate mobility evidence retrieved
+tsnR 23S rRNA methyltransferase	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+tunicamycin resistance protein	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	1	0	1	undetermined	False	no candidate mobility evidence retrieved
+undecaprenyl pyrophosphate related proteins	True	False	True	C2 unsatisfied (no mobility evidence retrieved: no CARD-curated PMID with mobility report)	2	0	2	undetermined	False	no candidate mobility evidence retrieved
+vanJ membrane protein	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family
+viomycin phosphotransferase	True	False	True	C2 unsatisfied (E2 reviewed: candidate not mobility evidence)	1	0	1	undetermined	False	candidate sentence is not mobility evidence for this family

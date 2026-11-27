@@ -1,0 +1,83 @@
+cand_idx	family	route	decision	evidence_type	pmid	doi	note
+0	AAC(6');AAC(6')-Ib-cr	E2	accept	plasmid	23361643	10.1093/jac/dkt001	mobilizable plasmid pMdT1 harbours aac(6')-Ib-cr4
+1	AIM beta-lactamase	E2	accept	insertion sequence	22985886	10.1128/AAC.05654-11	ISCR15-mediated movement of blaAIM-1
+2	AMM beta-lactamase	E2	reject_negative		40629814	10.1111/1751-7915.70191	published evidence indicates non-mobile / vertically inherited
+3	AMZ beta-lactamase	E2	reject_negative		37808287	10.3389/fmicb.2023.1252427	published evidence indicates non-mobile / vertically inherited
+4	ATP-binding cassette (ABC) antibiotic efflux pump;antibiotic efflux regulatory protein	E2	reject_not_mobility		11897587	10.1128/AAC.46.4.1038-1045.2002	candidate sentence is not mobility evidence for this family
+5	ATP-binding cassette (ABC) antibiotic efflux pump;antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump	E2	reject_not_mobility		12730173	10.1128/JB.185.10.3127-3138.2003	candidate sentence is not mobility evidence for this family
+6	BCL Beta-lactamase	E2	reject_not_mobility		12654668	10.1128/AAC.47.4.1343-1346.2003	candidate sentence is not mobility evidence for this family
+7	BPU Beta-lactamase	E2	reject_not_mobility		23812891	10.1007/s00792-013-0559-z	candidate sentence is not mobility evidence for this family
+8	BlaZ beta-lactamase	E3	accept	transposon		10.1128/aac.32.8.1164	blaZ on beta-lactamase transposon Tn4201 in S. aureus
+9	Bleomycin resistant protein	E2	accept	transposon	9923599	10.1016/s0014-5793(98)01613-5	Tn5-encoded bleomycin resistance
+10	CAE beta-lactamase	E2	accept	plasmid	36869066	10.1038/s41598-023-28312-w	novel plasmid carrying CAE
+11	CGA beta-lactamase	E2	reject_not_mobility		11897576	10.1128/AAC.46.4.966-970.2002	candidate sentence is not mobility evidence for this family
+12	CblA beta-lactamase	E2	reject_not_mobility		7985999	10.1128/AAC.38.8.1711	candidate sentence is not mobility evidence for this family
+13	DYB beta-lactamase	E2	reject_not_mobility		39009111	10.1016/j.ijid.2024.107174	candidate sentence is not mobility evidence for this family
+14	ESP beta-lactamase	E2	reject_not_mobility		26482314	10.1128/AAC.01424-15	candidate sentence is not mobility evidence for this family
+15	FIM beta-lactamase	E2	accept	conjugative	23114762	10.1128/AAC.01953-12	conjugative transfer of blaFIM-1
+16	FTU beta-lactamase	E2	reject_not_mobility		15640799	10.1038/ng1499	candidate sentence is not mobility evidence for this family
+17	General Bacterial Porin with reduced permeability to beta-lactams;antibiotic efflux regulatory protein;resistance-nodulation-cell division (RND) antibiotic efflux pump	E2	reject_not_mobility		2848006	10.1128/jb.170.12.5416-5422.1988	candidate sentence is not mobility evidence for this family
+18	HMB beta-lactamase	E2	accept	transposon	28065891	10.1093/jac/dkw554	blaHMB within Tn3-family transposon Tn6345
+19	IDC beta-lactamase	E2	accept	integron	32183280	10.3390/antibiotics9030123	integron-regulated class C beta-lactamase IDC
+20	IMI beta-lactamase;gene modulating beta-lactam resistance	E3	accept	transposon		10.1016/j.ijid.2017.09.014	blaIMI spread mediated by transposon Tn6306 in Enterobacteriaceae
+21	Intrinsic peptide antibiotic resistant Lps	E2	reject_not_mobility		23230287	10.1128/IAI.00704-12	candidate sentence is not mobility evidence for this family
+22	LAQ beta lactamase	E2	reject_negative		36504772	10.3389/fmicb.2022.990736	published evidence indicates non-mobile / vertically inherited
+23	LEN beta-lactamase	E2	reject_not_mobility		22809702	10.1093/jac/dks250	candidate sentence is not mobility evidence for this family
+24	MSI beta-lactamase	E2	reject_not_mobility		26482314	10.1128/AAC.01424-15	candidate sentence is not mobility evidence for this family
+25	MSI-OXA family beta-lactamase	E2	reject_not_mobility		26482314	10.1128/AAC.01424-15	candidate sentence is not mobility evidence for this family
+26	NPS beta-lactamase	E2	accept	plasmid	3089139	10.1128/AAC.29.1.99	plasmid-mediated beta-lactamase NPS-1
+27	OXA-12-like beta-lactamase	E2	reject_not_mobility		9068648	10.1128/jb.179.6.2006-2013.1997	candidate sentence is not mobility evidence for this family
+28	PFM beta-lactamase	E2	reject_not_mobility		34725905	10.1111/1462-2920.15822	candidate sentence is not mobility evidence for this family
+29	PRC beta-lactamase	E2	reject_negative		34975778	10.3389/fmicb.2021.732932	published evidence indicates non-mobile / vertically inherited
+30	PSZ beta-lactamase	E2	accept	plasmid	37529328	10.3389/fmicb.2023.1222703	plasmid pPEX85
+31	RATA beta-lactamase	E2	accept	horizontal transfer	38692330	10.1016/j.scitotenv.2024.172873	blaRATA-2 horizontal transfer via natural transformation
+32	RCP beta-lactamase	E2	reject_not_mobility		2788410	10.1042/bj2600803	candidate sentence is not mobility evidence for this family
+33	RSA beta-lactamase	E2	reject_not_mobility		29316517	10.1016/j.envint.2017.12.036	candidate sentence is not mobility evidence for this family
+34	RSA2 beta-lactamase	E2	reject_not_mobility		29316517	10.1016/j.envint.2017.12.036	candidate sentence is not mobility evidence for this family
+35	Rm3 family beta-lactamase	E2	reject_not_mobility		27431213	10.1128/AAC.00750-16	candidate sentence is not mobility evidence for this family
+36	SED beta-lactamase	E2	reject_not_mobility		11451687	10.1128/AAC.45.8.2287-2298.2001	candidate sentence is not mobility evidence for this family
+37	SFH beta-lactamase	E2	reject_not_mobility		12821491	10.1128/AAC.47.7.2330-2333.2003	candidate sentence is not mobility evidence for this family
+38	SHD beta-lactamase	E2	reject_not_mobility		29020980	10.1186/s40168-017-0353-8	candidate sentence is not mobility evidence for this family
+39	Serine/threonine kinases	E2	reject_not_mobility		37517789	10.1016/j.jmb.2023.168216	candidate sentence is not mobility evidence for this family
+40	TRU beta-lactamase	E2	reject_not_mobility		20124004	10.1128/AAC.01252-09	candidate sentence is not mobility evidence for this family
+41	TlrA-like 23S rRNA methyltransferase	E2	accept	plasmid	11580839	10.1046/j.1365-2958.2001.02602.x	transmissible plasmid-borne insertion element (tlrA/emtA)
+42	VAM beta-lactamase	E2	accept	plasmid	34424042	10.1128/AAC.01129-21	conjugative plasmid pC1579
+43	WUS beta-lactamase	E2	reject_negative		36532482	10.3389/fmicb.2022.1059997	published evidence indicates non-mobile / vertically inherited
+44	YRC beta-lactamase	E2	reject_not_mobility		16553832	10.1111/j.1574-6968.2006.00148.x	candidate sentence is not mobility evidence for this family
+45	aminoglycoside bifunctional resistance protein	E2	accept	integron	15561846	10.1128/AAC.48.12.4693-4702.2004	integron carrying fused aac(6')-30/aac(6')-Ib'
+46	ampC-type beta-lactamase	E2	reject_not_mobility		21304033	10.1345/aph.1P084	candidate sentence is not mobility evidence for this family
+47	antibiotic efflux regulatory protein;kdpDE	E2	reject_not_mobility		12618449	10.1128/JB.185.6.1851-1856.2003	candidate sentence is not mobility evidence for this family
+48	antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump	E2	reject_not_mobility		11914367	10.1128/JB.184.8.2319-2323.2002	candidate sentence is not mobility evidence for this family
+49	antibiotic efflux regulatory protein;resistance-nodulation-cell division (RND) antibiotic efflux pump	E2	reject_not_mobility		20126629	10.1371/journal.pone.0008946	candidate sentence is not mobility evidence for this family
+50	antibiotic-resistant isoleucyl-tRNA synthetase (ileS)	E2	accept	plasmid	11599741	10.1099/0022-1317-50-10-909	plasmid-borne high-level mupirocin resistance (mupA/ileS)
+51	antibiotic-resistant murA transferase	E2	reject_not_mobility		12562791	10.1128/JB.185.4.1218-1228.2003	candidate sentence is not mobility evidence for this family
+52	glycopeptide resistance gene cluster;vanH	E2	accept	conjugative	20733041	10.1128/AAC.01710-09	VanN resistance conjugally transferred (vanH)
+53	glycopeptide resistance gene cluster;vanK	E2	reject_negative		25042042	10.1111/1751-7915.12139	published evidence indicates non-mobile / vertically inherited
+54	glycopeptide resistance gene cluster;vanR	E2	accept	conjugative	20733041	10.1128/AAC.01710-09	VanN resistance conjugally transferred (vanR)
+55	glycopeptide resistance gene cluster;vanS	E2	accept	conjugative	20733041	10.1128/AAC.01710-09	VanN resistance conjugally transferred (vanS)
+56	glycopeptide resistance gene cluster;vanT	E2	accept	conjugative	21807981	10.1128/AAC.00714-11	VanN transferable by conjugation (vanT)
+57	glycopeptide resistance gene cluster;vanW	E3	accept	transposon		10.1099/00221287-146-6-1481	vanW within vanB cluster on conjugative transposon Tn1549
+58	glycopeptide resistance gene cluster;vanX	E2	accept	conjugative	20733041	10.1128/AAC.01710-09	VanN resistance conjugally transferred (vanX)
+59	glycopeptide resistance gene cluster;vanXY	E2	accept	conjugative	21807981	10.1128/AAC.00714-11	VanN transferable by conjugation (vanXY)
+60	glycopeptide resistance gene cluster;vanY	E2	accept	conjugative	20733041	10.1128/AAC.01710-09	VanN resistance conjugally transferred (vanY)
+61	glycopeptide resistance gene cluster;vanZ	E2	accept	transposon	8380148	10.1128/jb.175.1.117-127.1993	Tn1546 transposon (vanZ)
+62	intrinsic colistin resistant phosphoethanolamine transferase	E2	reject_not_mobility		29631403	10.1021/acschembio.8b00116	candidate sentence is not mobility evidence for this family
+63	lincosamide nucleotidyltransferase (LNU)	E2	accept	plasmid	17329268	10.1093/jac/dkm008	plasmid types carrying lnu(A)
+64	lipid A phosphatase	E2	reject_not_mobility		20657724	10.4248/IJOS.09062	candidate sentence is not mobility evidence for this family
+65	lsa-type ABC-F protein	E2	accept	plasmid	23386262	10.1093/jac/dkt015	lsa(E)-carrying 41 kb plasmid
+66	macrolide esterase	E2	accept	integron	12654734	10.1093/jac/dkg169	integron gene cassette ere(A)
+67	macrolide phosphotransferase (MPH)	E2	accept	plasmid	17101677	10.1128/AAC.00802-06	IncP-1beta plasmid pRSB111
+68	msr-type ABC-F protein	E2	accept	plasmid	33118027	10.1093/jac/dkaa405	mef(F)-msr(G) on plasmid pMiCAN82a
+69	multidrug and toxic compound extrusion (MATE) transporter	E2	reject_not_mobility		14695443	10.1111/j.1348-0421.2003.tb03467.x	candidate sentence is not mobility evidence for this family
+70	rifampin monooxygenase	E2	reject_not_mobility		19942945	10.1038/ja.2009.116	candidate sentence is not mobility evidence for this family
+71	rifamycin-resistant beta-subunit of RNA polymerase (rpoB)	E2	reject_not_mobility		16569850	10.1128/AAC.50.4.1342-1346.2006	candidate sentence is not mobility evidence for this family
+72	sal-type ABC-F protein	E3	reject_negative			10.1093/nar/gkac058	Sal-type ABC-F documented as intrinsic/common target-protection mediators in staphylococci (no mobility evidence)
+73	small multidrug resistance (SMR) antibiotic efflux pump	E2	accept	plasmid	10196743	10.1046/j.1365-2672.1999.00672.x	qacG on plasmid pST94
+74	streptogramin vat acetyltransferase	E2	accept	plasmid	8540711	10.1128/AAC.39.9.2027	S. aureus plasmids conferring streptogramin A resistance (vat)
+75	streptogramin vgb lyase	E3	accept	plasmid		10.1128/aac.42.7.1794	vgbB carried on staphylococcal plasmid pIP1714
+76	streptothricin acetyltransferase (SAT)	E2	accept	plasmid	2550905	10.1093/nar/17.17.7103	plasmid-borne sat-1
+77	subclass B1 Bacteroides xylanisolvens crx beta-lactamase	E2	accept	insertion sequence	35296904	10.1093/jac/dkac088	putative genomic island with IS elements (crxA)
+78	vanJ membrane protein	E2	reject_not_mobility		15130128	10.1111/j.1365-2958.2004.04032.x	candidate sentence is not mobility evidence for this family
+79	vga-type ABC-F protein	E2	accept	plasmid	9427556	10.1016/s0378-1119(97)00464-2	vgaB on plasmids
+80	viomycin phosphotransferase	E2	reject_not_mobility		2987648	10.1007/BF00327505	candidate sentence is not mobility evidence for this family
+-1	GPC beta-lactamase	E2	accept	genetic island + insertion sequences	31960033	10.1093/jac/dkz536	blaGPC-1 on chromosome within a 26 kb genetic island surrounded by multiple ISs (supplementary screen; original keyword screen false-negative)

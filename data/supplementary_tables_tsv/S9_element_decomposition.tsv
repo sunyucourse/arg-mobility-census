@@ -1,0 +1,11 @@
+Table S9 | Element-type decomposition of window positivity by lineage x habitat (descriptive; row caliber, +/-10 kb window, membership recomputed from the full-frame detector-call table; reproduces the registered base rate 46.43% exactly). pct_* = percentage of evaluable hit rows whose window overlaps a call of that detector; pos_share_* = among rows positive for any structured element, percentage carrying that detector combination. frame: full = all genomes; finished = finished-genome subset (row caliber; canonical unique-site finished-genome rates are in Table S13, Block 7).														
+														
+n_sites	pct_any_structured	pct_IS	pct_MEF	pct_IF2	pos_share_IS_only	pos_share_MEF_only	pos_share_IF2_only	pos_share_IS+MEF	pos_share_IS+IF2	pos_share_MEF+IF2	pos_share_all_three	frame	lineage	habitat
+36104	50.055396	30.376136	35.156769	21.471305	11.913457	22.758964	12.953741	22.432492	4.897078	3.602258	21.44201	full	gram_negative	environmental
+18691	56.048366	43.689476	42.651544	17.13124	14.490263	14.261168	5.202367	40.683467	4.209622	2.586865	18.566247	full	gram_negative	host_associated
+10521	16.671419	16.053607	8.041061	0.95048	48.004561	3.648803	0.057013	42.645382	3.705815	0	1.938426	full	gram_positive	environmental
+16859	52.138324	32.119343	31.099116	3.487751	38.236633	36.279863	2.116041	18.794084	0	0	4.573379	full	gram_positive	host_associated
+11776	54.585598	41.474185	45.3125	22.443954	5.460485	18.621655	4.029247	34.800871	7.498444	1.369011	28.220286	finished	gram_negative	environmental
+8041	70.874269	63.636364	58.38826	34.871285	3.351465	1.175645	7.422355	46.271276	6.843306	1.614318	33.321635	finished	gram_negative	host_associated
+2284	16.637478	16.50613	8.012259	1.488616	51.842105	0.789474	0	38.421053	0	0	8.947368	finished	gram_positive	environmental
+3595	53.351878	40.945758	31.488178	0.945758	40.980188	23.253389	0	33.993743	0	0	1.77268	finished	gram_positive	host_associated

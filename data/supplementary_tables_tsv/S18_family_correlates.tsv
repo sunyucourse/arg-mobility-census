@@ -1,0 +1,21 @@
+Table S18 | Family-level correlates of delta_f (exploratory). Block 1: Kruskal-Wallis across resistance-mechanism classes and Spearman correlation with median family gene length, by lineage. Block 2: median delta_f by mechanism class and lineage (descriptive).						
+						
+Block 1 | Tests						
+lineage	n_families	kw_stat	kw_p	n_mech_groups	spearman_len_rho	spearman_len_p
+gram_negative	44	0.870683	0.832496	4	0.028026	0.860151
+gram_positive	38	5.646628	0.130127	4	-0.14587	0.403086
+						
+Block 2 | Median delta_f by mechanism						
+lineage	mechanism	median	size			
+gram_negative	antibiotic efflux	0.115037	3			
+gram_negative	antibiotic inactivation	0	31			
+gram_negative	antibiotic target alteration	0	3			
+gram_negative	antibiotic target protection	-0.176471	3			
+gram_negative	antibiotic target replacement	0.144737	2			
+gram_negative	no_CARD_record	-0.037131	2			
+gram_positive	antibiotic efflux	0.193323	2			
+gram_positive	antibiotic inactivation	0.61258	16			
+gram_positive	antibiotic target alteration	0.057315	11			
+gram_positive	antibiotic target protection	0.32323	4			
+gram_positive	antibiotic target replacement	-0.036637	2			
+gram_positive	no_CARD_record	0.231521	3			

@@ -1,0 +1,19 @@
+Table S2 | Sixteen pre-registered consistency cells, frozen alongside the headline cells before analysis.										
+										
+stratum	tier	outcome	registered_pair_fold	a_cellunit_fold	b_boot_median	b_ci95	b_p_addone	c_eqweight_fold	b_ci_crosses1	dir_consistent_all
+gram_negative_associated	union	mixed	1.871	1.8675	1.8751	[1.556, 2.213]	0.0001	2.3801	False	True
+gram_negative_associated	primary	mixed	1.951	1.7702	1.7885	[1.419, 2.162]	0.0001	2.785	False	True
+gram_negative_associated	union	host_associated	1.799	1.6792	1.6867	[1.311, 2.188]	0.0001	2.5937	False	True
+gram_negative_associated	primary	host_associated	0.904	1.2414	1.2354	[0.897, 1.706]	0.9011	1.9957	True	False
+gram_positive_associated	union	mixed	0.881	0.8899	0.8904	[0.681, 1.231]	0.2405	0.6847	True	True
+gram_positive_associated	primary	mixed	0.641	0.5932	0.5963	[0.443, 0.837]	0.0001	0.4464	False	True
+gram_positive_associated	union	host_associated	2.213	2.1324	2.1489	[1.773, 2.767]	0.0001	2.6365	False	True
+gram_positive_associated	primary	host_associated	1.736	1.6085	1.6264	[1.307, 2.074]	0.0001	2.238	False	True
+cross_lineage	union	mixed	0.873	1.0864	1.091	[0.894, 1.389]	0.783	1.3862	True	False
+cross_lineage	primary	mixed	0.678	0.9112	0.9255	[0.636, 1.320]	0.3401	1.5649	True	False
+cross_lineage	union	host_associated	2.487	2.2942	2.2826	[1.837, 2.444]	0.0001	2.1235	False	True
+cross_lineage	primary	host_associated	1.884	1.6877	1.6812	[1.253, 1.829]	0.0022	1.6157	False	True
+undetermined	union	mixed	2.32	1.9568	1.9437	[1.461, 2.462]	0.0008	1.7574	False	True
+undetermined	primary	mixed	2.784	2.2348	2.2238	[1.622, 2.782]	0.0003	2.1477	False	True
+undetermined	union	host_associated	1.462	1.6353	1.6394	[1.022, 2.189]	0.022	2.2103	False	True
+undetermined	primary	host_associated	0.964	1.1352	1.1047	[0.483, 1.822]	0.6198	1.4336	True	False

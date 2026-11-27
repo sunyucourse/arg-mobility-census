@@ -1,0 +1,94 @@
+Table S11 | S2 verdicts and robustness. Block 1: median per-family delta_f verdicts by lineage and caliber (family-block bootstrap, 9,999 resamples, seed 20261115; two-sided sign test; label-permutation, 9,999 draws, seed 20261116). Block 2: sensitivity across windows (+/-5/10/20 kb), indicators (+/- IntegronFinder2), and logical bounds. Block 3: label-permutation null intervals.											
+											
+Block 1 | Verdicts (site and unit calibers)											
+lineage	caliber	n_families	median_delta	boot_ci_lo	boot_ci_hi	n_pos	n_neg	n_zero	binom_p	perm_addone_p	verdict
+gram_negative	site_level(对级/主口径)	44	0	0	0.023936	18	10	16	0.184933	0.9822	不作方向性结论
+gram_negative	unit(单元口径)	44	0	0	0.033992	17	11	16	0.344928	0.9775	不作方向性结论
+gram_positive	site_level(对级/主口径)	38	0.219619	0.050247	0.593265	28	7	3	0.000508	0.0001	host>env
+gram_positive	unit(单元口径)	38	0.167019	0.07349	0.421931	28	7	3	0.000508	0.0001	host>env
+											
+Block 2 | Window x indicator x bound sensitivity (72 configurations)											
+window	indicator	bound	lineage	caliber	n_families	median_delta	boot_ci_lo	boot_ci_hi	binom_p	verdict	
+w5	MGE+IF2	evaluable	gram_negative	d_site	44	0	0	0.005812	0.136046	不作方向性结论	
+w5	MGE+IF2	evaluable	gram_negative	d_unit	44	0	0	0.038462	0.264931	不作方向性结论	
+w5	MGE+IF2	evaluable	gram_positive	d_site	38	0.121503	0.036564	0.493823	0.000195	host>env	
+w5	MGE+IF2	evaluable	gram_positive	d_unit	38	0.135274	0.049453	0.299518	1e-06	host>env	
+w5	MGE+IF2	undet_to_neg	gram_negative	d_site	48	0	0	0.04831	0.310505	不作方向性结论	
+w5	MGE+IF2	undet_to_neg	gram_negative	d_unit	48	0	0	0.031976	0.175465	不作方向性结论	
+w5	MGE+IF2	undet_to_neg	gram_positive	d_site	41	0.092857	0.025	0.294911	0.001658	host>env	
+w5	MGE+IF2	undet_to_neg	gram_positive	d_unit	41	0.089732	0.025911	0.211111	0.000753	host>env	
+w5	MGE+IF2	undet_to_pos	gram_negative	d_site	48	0	0	0.018333	0.607591	不作方向性结论	
+w5	MGE+IF2	undet_to_pos	gram_negative	d_unit	48	0	-0.003653	0	1	不作方向性结论	
+w5	MGE+IF2	undet_to_pos	gram_positive	d_site	41	0.262834	0.164009	0.428744	4.1e-05	host>env	
+w5	MGE+IF2	undet_to_pos	gram_positive	d_unit	41	0.250078	0.10865	0.353473	0.000191	host>env	
+w5	MGE-IF2	evaluable	gram_negative	d_site	43	0.002717	0	0.085437	0.050102	不作方向性结论	
+w5	MGE-IF2	evaluable	gram_negative	d_unit	43	0	0	0.089286	0.215327	不作方向性结论	
+w5	MGE-IF2	evaluable	gram_positive	d_site	38	0.078366	0.036564	0.493823	0.000195	host>env	
+w5	MGE-IF2	evaluable	gram_positive	d_unit	38	0.131455	0.049453	0.284722	1e-06	host>env	
+w5	MGE-IF2	undet_to_neg	gram_negative	d_site	48	0.062093	0	0.189598	0.043559	不作方向性结论	
+w5	MGE-IF2	undet_to_neg	gram_negative	d_unit	48	0.018292	0	0.191725	0.08843	不作方向性结论	
+w5	MGE-IF2	undet_to_neg	gram_positive	d_site	41	0.083887	0.015346	0.266393	0.005098	host>env	
+w5	MGE-IF2	undet_to_neg	gram_positive	d_unit	41	0.078601	0.015501	0.18569	0.000753	host>env	
+w5	MGE-IF2	undet_to_pos	gram_negative	d_site	48	0	0	0.083318	0.255875	不作方向性结论	
+w5	MGE-IF2	undet_to_pos	gram_negative	d_unit	48	0	-0.003653	0.09275	0.627103	不作方向性结论	
+w5	MGE-IF2	undet_to_pos	gram_positive	d_site	41	0.262834	0.164009	0.428744	4.1e-05	host>env	
+w5	MGE-IF2	undet_to_pos	gram_positive	d_unit	41	0.250078	0.10865	0.353473	0.000191	host>env	
+w10	MGE+IF2	evaluable	gram_negative	d_site	44	0	0	0.023936	0.184933	不作方向性结论	
+w10	MGE+IF2	evaluable	gram_negative	d_unit	44	0	0	0.033992	0.344928	不作方向性结论	
+w10	MGE+IF2	evaluable	gram_positive	d_site	38	0.219619	0.050247	0.593265	0.000508	host>env	
+w10	MGE+IF2	evaluable	gram_positive	d_unit	38	0.167019	0.07349	0.421931	0.000508	host>env	
+w10	MGE+IF2	undet_to_neg	gram_negative	d_site	48	0	0	0.068331	0.310505	不作方向性结论	
+w10	MGE+IF2	undet_to_neg	gram_negative	d_unit	48	0	0	0.041667	0.310505	不作方向性结论	
+w10	MGE+IF2	undet_to_neg	gram_positive	d_site	41	0.157407	0.011582	0.328656	0.003378	host>env	
+w10	MGE+IF2	undet_to_neg	gram_positive	d_unit	41	0.084325	0.019025	0.200225	0.005098	host>env	
+w10	MGE+IF2	undet_to_pos	gram_negative	d_site	48	0	0	0.000765	0.86005	不作方向性结论	
+w10	MGE+IF2	undet_to_pos	gram_negative	d_unit	48	0	0	0.020833	0.728332	不作方向性结论	
+w10	MGE+IF2	undet_to_pos	gram_positive	d_site	41	0.250664	0.14115	0.450312	7e-06	host>env	
+w10	MGE+IF2	undet_to_pos	gram_positive	d_unit	41	0.2382	0.140873	0.320078	7e-06	host>env	
+w10	MGE-IF2	evaluable	gram_negative	d_site	43	0	0	0.058308	0.042774	不作方向性结论	
+w10	MGE-IF2	evaluable	gram_negative	d_unit	43	0	0	0.070157	0.361595	不作方向性结论	
+w10	MGE-IF2	evaluable	gram_positive	d_site	38	0.21929	0.050247	0.566667	0.000508	host>env	
+w10	MGE-IF2	evaluable	gram_positive	d_unit	38	0.167019	0.07349	0.421931	0.000508	host>env	
+w10	MGE-IF2	undet_to_neg	gram_negative	d_site	48	0.070281	0	0.19592	0.038477	不作方向性结论	
+w10	MGE-IF2	undet_to_neg	gram_negative	d_unit	48	0.024405	0	0.201037	0.15386	不作方向性结论	
+w10	MGE-IF2	undet_to_neg	gram_positive	d_site	41	0.081019	0.008337	0.301929	0.009475	host>env	
+w10	MGE-IF2	undet_to_neg	gram_positive	d_unit	41	0.074287	0.012773	0.184	0.005098	host>env	
+w10	MGE-IF2	undet_to_pos	gram_negative	d_site	48	0	0	0.02	0.607591	不作方向性结论	
+w10	MGE-IF2	undet_to_pos	gram_negative	d_unit	48	0	0	0.037981	0.49956	不作方向性结论	
+w10	MGE-IF2	undet_to_pos	gram_positive	d_site	41	0.250664	0.14115	0.450312	7e-06	host>env	
+w10	MGE-IF2	undet_to_pos	gram_positive	d_unit	41	0.2382	0.140873	0.320078	7e-06	host>env	
+w20	MGE+IF2	evaluable	gram_negative	d_site	42	0	0	0.021168	0.344928	不作方向性结论	
+w20	MGE+IF2	evaluable	gram_negative	d_unit	42	0	0	0.011237	0.850554	不作方向性结论	
+w20	MGE+IF2	evaluable	gram_positive	d_site	37	0.253968	0.073321	0.508048	0.002935	host>env	
+w20	MGE+IF2	evaluable	gram_positive	d_unit	37	0.233654	0.127905	0.302099	3.9e-05	host>env	
+w20	MGE+IF2	undet_to_neg	gram_negative	d_site	48	0	0	0.068986	0.310505	不作方向性结论	
+w20	MGE+IF2	undet_to_neg	gram_negative	d_unit	48	0	0	0.027902	0.310505	不作方向性结论	
+w20	MGE+IF2	undet_to_neg	gram_positive	d_site	41	0.164286	0	0.297498	0.072951	不作方向性结论	
+w20	MGE+IF2	undet_to_neg	gram_positive	d_unit	41	0.064623	0	0.156704	0.098872	不作方向性结论	
+w20	MGE+IF2	undet_to_pos	gram_negative	d_site	48	0	0	0.007359	0.728332	不作方向性结论	
+w20	MGE+IF2	undet_to_pos	gram_negative	d_unit	48	0	0	0.020565	0.48685	不作方向性结论	
+w20	MGE+IF2	undet_to_pos	gram_positive	d_site	41	0.211326	0.12042	0.34063	1.3e-05	host>env	
+w20	MGE+IF2	undet_to_pos	gram_positive	d_unit	41	0.172619	0.139896	0.273157	2e-06	host>env	
+w20	MGE-IF2	evaluable	gram_negative	d_site	41	0	0	0.036928	0.098737	不作方向性结论	
+w20	MGE-IF2	evaluable	gram_negative	d_unit	41	0	0	0.031982	0.584665	不作方向性结论	
+w20	MGE-IF2	evaluable	gram_positive	d_site	37	0.253968	0.073321	0.508048	0.002935	host>env	
+w20	MGE-IF2	evaluable	gram_positive	d_unit	37	0.233654	0.127905	0.306131	3.9e-05	host>env	
+w20	MGE-IF2	undet_to_neg	gram_negative	d_site	48	0.07468	0	0.207143	0.08069	不作方向性结论	
+w20	MGE-IF2	undet_to_neg	gram_negative	d_unit	48	0.017523	0	0.198037	0.08069	不作方向性结论	
+w20	MGE-IF2	undet_to_neg	gram_positive	d_site	41	0.1	0	0.265556	0.143307	不作方向性结论	
+w20	MGE-IF2	undet_to_neg	gram_positive	d_unit	41	0.055556	0	0.142181	0.098872	不作方向性结论	
+w20	MGE-IF2	undet_to_pos	gram_negative	d_site	48	0	0	0.018868	0.49956	不作方向性结论	
+w20	MGE-IF2	undet_to_pos	gram_negative	d_unit	48	0	0	0.020833	0.310505	不作方向性结论	
+w20	MGE-IF2	undet_to_pos	gram_positive	d_site	41	0.211326	0.12042	0.34063	1.3e-05	host>env	
+w20	MGE-IF2	undet_to_pos	gram_positive	d_unit	41	0.172619	0.139896	0.274083	2e-06	host>env	
+											
+Block 3 | Label-permutation null (9,999 permutations)											
+window	indicator	lineage	caliber	n_families	obs_median	null_median	null_p025	null_p975	addone_p_ge_obs	B	seed
+w10	MGE+IF2	gram_negative	d_site	44	0	0	0	0.011608	0.9822	9999	20261116
+w10	MGE+IF2	gram_negative	d_unit	44	0	0	0	0.012907	0.9775	9999	20261116
+w10	MGE+IF2	gram_positive	d_site	38	0.219619	0	-0.074383	0.093207	0.0001	9999	20261116
+w10	MGE+IF2	gram_positive	d_unit	38	0.167019	0	-0.053314	0.071209	0.0001	9999	20261116
+w10	MGE-IF2	gram_negative	d_site	43	0	0	-0.032891	0.041667	0.9151	9999	20261116
+w10	MGE-IF2	gram_negative	d_unit	43	0	0	-0.036088	0.046873	0.9124	9999	20261116
+w10	MGE-IF2	gram_positive	d_site	38	0.21929	0	-0.08398	0.1	0.0001	9999	20261116
+w10	MGE-IF2	gram_positive	d_unit	38	0.167019	0	-0.060943	0.077269	0.0001	9999	20261116

@@ -1,0 +1,202 @@
+Table S3 | Mobile-context base rates (registered indicator: ISEScan + MobileElementFinder + IntegronFinder2, +/-10 kb, inclusive bound; evaluable hits only): overall, by lineage, descriptively by ecological category, and per family.				
+				
+level	key	n_evaluable	n_positive	rate
+overall	ALL	162245	75334	0.464322
+lineage	gram_negative	126360	59812	0.473346
+lineage	gram_positive	34253	14415	0.420839
+lineage	other_ambiguous	1632	1107	0.678309
+category_descriptive	environmental	46836	20007	0.427171
+category_descriptive	host_associated	36243	19586	0.540408
+category_descriptive	mixed	72463	32229	0.444765
+category_descriptive	no_qualified_genomes	11	4	0.363636
+category_descriptive	unknown	6692	3508	0.524208
+family	16S rRNA methyltransferase (A1408)	4	2	0.5
+family	16S rRNA methyltransferase (G1405)	20	8	0.4
+family	AAC(2')	354	10	0.028249
+family	AAC(3)	646	381	0.589783
+family	AAC(6')	1348	889	0.659496
+family	AAC(6');AAC(6')-Ib-cr	392	386	0.984694
+family	ACC beta-lactamase	69	0	0
+family	ACI beta-lactamase	30	28	0.933333
+family	ACT beta-lactamase	9993	827	0.082758
+family	ADC beta-lactamase without carbapenemase activity	1021	51	0.049951
+family	AER beta-lactamase	6	2	0.333333
+family	AIM beta-lactamase	24	0	0
+family	ANT(2'')	380	380	1
+family	ANT(3'')	5184	5164	0.996142
+family	ANT(4')	14	5	0.357143
+family	ANT(6)	521	362	0.694818
+family	ANT(9)	22	14	0.636364
+family	APH(2'')	59	28	0.474576
+family	APH(3'')	639	580	0.907668
+family	APH(3')	1048	870	0.830153
+family	APH(3')-IV	5	0	0
+family	APH(4)	16	16	1
+family	APH(6)	795	748	0.940881
+family	APH(7'')	4	0	0
+family	APH(9)	51	1	0.019608
+family	AST Beta-lactamase	12	0	0
+family	ATP-binding cassette (ABC) antibiotic efflux pump	5426	343	0.063214
+family	BEL beta-lactamase	7	7	1
+family	BIL Beta-lactamase	30	20	0.666667
+family	BIM beta-lactamase	2	2	1
+family	BKC Beta-lactamase	26	0	0
+family	BRO Beta-lactamase	24	0	0
+family	BlaB beta-lactamase	400	0	0
+family	BlaZ beta-lactamase	19	13	0.684211
+family	Bleomycin resistant protein	9	6	0.666667
+family	CAE beta-lactamase	3	2	0.666667
+family	CAM beta-lactamase	3	0	0
+family	CARB beta-lactamase	927	292	0.314995
+family	CGB beta-lactamase	156	8	0.051282
+family	CKO beta-lactamase	2	0	0
+family	CME beta-lactamase	24	0	0
+family	CMH beta-lactamase	1782	132	0.074074
+family	CMY beta-lactamase	5648	3724	0.659348
+family	CTX-M beta-lactamase	5354	2986	0.557714
+family	CepA beta-lactamase	28	0	0
+family	CfiA beta-lactamase	27	0	0
+family	Cfr-like 23S rRNA methyltransferase	503	93	0.184891
+family	CfxA beta-lactamase	912	432	0.473684
+family	CphA beta-lactamase	255	34	0.133333
+family	DES beta-lactamase	12	0	0
+family	DHA beta-lactamase	285	0	0
+family	EBR beta-lactamase	46	0	0
+family	ERP beta-lactamase	4	0	0
+family	Erm-like 23S rRNA methyltransferase	766	363	0.47389
+family	FAR beta-lactamase	2	0	0
+family	FONA beta-lactamase	138	19	0.137681
+family	FOX beta-lactamase	115	0	0
+family	FRI beta-lactamase	52	52	1
+family	Fom phosphotransferase family	12	0	0
+family	GES beta-lactamase	261	261	1
+family	GOB beta-lactamase	501	0	0
+family	GPC beta-lactamase	24	0	0
+family	HMB beta-lactamase	2	0	0
+family	IDC beta-lactamase	4	2	0.5
+family	IMI beta-lactamase	32	32	1
+family	IMI beta-lactamase;gene modulating beta-lactam resistance	1	1	1
+family	IMP beta-lactamase	1638	1515	0.924908
+family	IND beta-lactamase	2360	122	0.051695
+family	JOHN beta-lactamase	148	6	0.040541
+family	KHM beta-lactamase	15	0	0
+family	KLUC beta-lactamase	81	63	0.777778
+family	KPC beta-lactamase	2168	2168	1
+family	LAP beta-lactamase	24	24	1
+family	LCR beta-lactamase	4	2	0.5
+family	LMB beta-lactamase	24	4	0.166667
+family	LUT beta-lactamase	14	0	0
+family	MAL beta-lactamase	4	0	0
+family	MCR phosphoethanolamine transferase	1518	635	0.418314
+family	MIR beta-lactamase	2052	152	0.074074
+family	MOR beta-lactamase	10	0	0
+family	MOX beta-lactamase	77	0	0
+family	MUS beta-lactamase	15	0	0
+family	Miscellaneous ABC-F subfamily ATP-binding cassette ribosomal protection proteins	343	266	0.77551
+family	NDM beta-lactamase	1728	1728	1
+family	NPS beta-lactamase	1	1	1
+family	OCH beta-lactamase	180	15	0.083333
+family	OKP beta-lactamase	738	410	0.555556
+family	OXA beta-lactamase without subfamily	865	218	0.252023
+family	OXA-1-like beta-lactamase	240	240	1
+family	OXA-10-like beta-lactamase	1680	1680	1
+family	OXA-114-like beta-lactamase	219	33	0.150685
+family	OXA-134-like beta-lactamase	333	46	0.138138
+family	OXA-143-like beta-lactamase	17	17	1
+family	OXA-184-like beta-lactamase	94	0	0
+family	OXA-198-like beta-lactamase	44	30	0.681818
+family	OXA-2-like beta-lactamase	658	612	0.930091
+family	OXA-211-like beta-lactamase	52	0	0
+family	OXA-213-like beta-lactamase	1963	146	0.074376
+family	OXA-214-like beta-lactamase	33	0	0
+family	OXA-22-like beta-lactamase	183	0	0
+family	OXA-229-like beta-lactamase	124	0	0
+family	OXA-23-like beta-lactamase	152	76	0.5
+family	OXA-24-like beta-lactamase	22	22	1
+family	OXA-266-like beta-lactamase	3	0	0
+family	OXA-274-like beta-lactamase	32	0	0
+family	OXA-286-like beta-lactamase	324	0	0
+family	OXA-294-like beta-lactamase	53	0	0
+family	OXA-364-like beta-lactamase	56	8	0.142857
+family	OXA-42-like beta-lactamase	40	16	0.4
+family	OXA-427-like beta-lactamase	64	0	0
+family	OXA-46-like beta-lactamase	167	157	0.94012
+family	OXA-48-like beta-lactamase	886	291	0.328442
+family	OXA-493-like beta-lactamase	60	0	0
+family	OXA-5-like beta-lactamase	76	76	1
+family	OXA-50-like beta-lactamase	222	0	0
+family	OXA-51-like beta-lactamase	2298	0	0
+family	OXA-548-like beta-lactamase	28	0	0
+family	OXA-55-like beta-lactamase	36	0	0
+family	OXA-58-like beta-lactamase	150	150	1
+family	OXA-60-like beta-lactamase	207	0	0
+family	OXA-61-like beta-lactamase	58	0	0
+family	OXA-62-like beta-lactamase	175	0	0
+family	OXA-63-like beta-lactamase	39	0	0
+family	OXA-9-like beta-lactamase	21	21	1
+family	OXY beta-lactamase	679	97	0.142857
+family	PAM beta-lactamase	10	5	0.5
+family	PAU beta-lactamase	4	2	0.5
+family	PBP2-like beta-lactam resistant peptidoglycan transpeptidase	46	20	0.434783
+family	PER beta-lactamase	350	100	0.285714
+family	PME beta-lactamase	2	0	0
+family	POM beta-lactamase	3	0	0
+family	PSZ beta-lactamase	11	0	0
+family	RAHN beta-lactamase	72	18	0.25
+family	RATA beta-lactamase	66	11	0.166667
+family	ROB beta-lactamase	126	112	0.888889
+family	SFO beta-lactamase	14	2	0.142857
+family	SGM beta-lactamase	287	2	0.006969
+family	SHV beta-lactamase	3303	1835	0.555556
+family	SMB beta-lactamase	8	0	0
+family	SPG beta-lactamase	2	0	0
+family	SPU beta-lactamase	4	0	0
+family	SRT beta-lactamase	112	0	0
+family	SST beta-lactamase	40	0	0
+family	TEM beta-lactamase	14068	11339	0.806014
+family	TER beta-lactamase	26	0	0
+family	TUS beta-lactamase	6	0	0
+family	Target protecting FusB-type protein conferring resistance to Fusidic acid	3	2	0.666667
+family	TlrA-like 23S rRNA methyltransferase	369	44	0.119241
+family	VEB beta-lactamase	196	196	1
+family	VHH beta-lactamase	22	0	0
+family	VHW beta-lactamase	22	0	0
+family	VIM beta-lactamase	1529	1529	1
+family	VMB beta-lactamase	14	8	0.571429
+family	Van ligase;glycopeptide resistance gene cluster	112	36	0.321429
+family	aminoglycoside bifunctional resistance protein	26	16	0.615385
+family	antibiotic-resistant isoleucyl-tRNA synthetase (ileS)	109	9	0.082569
+family	chloramphenicol acetyltransferase (CAT)	728	434	0.596154
+family	chloramphenicol phosphotransferase	838	22	0.026253
+family	fosC phosphotransferase family	8	8	1
+family	fosfomycin thiol transferase	973	185	0.190134
+family	glycopeptide resistance gene cluster;vanH	41	18	0.439024
+family	glycopeptide resistance gene cluster;vanR	3657	366	0.100082
+family	glycopeptide resistance gene cluster;vanS	96	25	0.260417
+family	glycopeptide resistance gene cluster;vanT	4	1	0.25
+family	glycopeptide resistance gene cluster;vanW	8	3	0.375
+family	glycopeptide resistance gene cluster;vanX	181	49	0.270718
+family	glycopeptide resistance gene cluster;vanXY	7	1	0.142857
+family	glycopeptide resistance gene cluster;vanY	20	7	0.35
+family	glycopeptide resistance gene cluster;vanZ	16	8	0.5
+family	lincosamide nucleotidyltransferase (LNU)	285	212	0.74386
+family	lsa-type ABC-F protein	239	56	0.23431
+family	macrolide esterase	110	88	0.8
+family	macrolide phosphotransferase (MPH)	171	102	0.596491
+family	major facilitator superfamily (MFS) antibiotic efflux pump	9701	3760	0.387589
+family	msr-type ABC-F protein	363	245	0.674931
+family	nitroimidazole reductase	108	14	0.12963
+family	quinolone resistance protein (qnr)	12043	1753	0.145562
+family	resistance-nodulation-cell division (RND) antibiotic efflux pump	10041	872	0.086844
+family	rifampin ADP-ribosyltransferase (Arr)	167	105	0.628743
+family	small multidrug resistance (SMR) antibiotic efflux pump	495	65	0.131313
+family	streptogramin vat acetyltransferase	67	11	0.164179
+family	streptogramin vgb lyase	15	2	0.133333
+family	streptothricin acetyltransferase (SAT)	83	54	0.650602
+family	subclass B1 PEDO beta-lactamase	20	2	0.1
+family	subclass B3 PEDO beta-lactamase	42	0	0
+family	sulfonamide resistant sul	11377	11166	0.981454
+family	tetracycline inactivation enzyme	981	729	0.743119
+family	tetracycline-resistant ribosomal protection protein	14629	7600	0.519516
+family	trimethoprim resistant dihydrofolate reductase dfr	1784	1458	0.817265
+family	vga-type ABC-F protein	9	4	0.444444

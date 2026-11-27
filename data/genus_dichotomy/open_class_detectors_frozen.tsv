@@ -1,0 +1,13 @@
+class	keyword	detector_kind	pattern	unique_strings_hit	genome_occurrences
+ambiguous	medium	open_class_detector	(?<![^\W_])medium(?![^\W_])	62	284
+ambiguous	media	open_class_detector	(?<![^\W_])media(?![^\W_])	45	208
+ambiguous	broth	open_class_detector	(?<![^\W_])broth(?![^\W_])	25	43
+ambiguous	agar	open_class_detector	(?<![^\W_])agar(?![^\W_])	28	67
+ambiguous	culture	open_class_detector	(?<![^\W_])culture(?![^\W_])	509	3642
+ambiguous	chemostat	open_class_detector	(?<![^\W_])chemostat(?![^\W_])	7	70
+ambiguous	incubated	open_class_detector	(?<![^\W_])incubated(?![^\W_])	13	177
+ambiguous	inoculated	open_class_detector	(?<![^\W_])inoculated(?![^\W_])	99	660
+ambiguous	supplemented	open_class_detector	(?<![^\W_])supplemented(?![^\W_])	5	10
+ambiguous	treated	open_class_detector	(?<![^\W_])treated(?![^\W_])	48	228
+ambiguous	treatment	open_class_detector	(?<![^\W_])treatment(?![^\W_])	176	2242
+ambiguous	experiment	open_class_detector	(?<![^\W_])experiment(?![^\W_])	30	772

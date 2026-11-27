@@ -1,0 +1,31 @@
+Table S17 | Functional composition under the registered mobileOG-strict parallel indicator (exploratory). Block 1: strict-indicator positivity by lineage x habitat (share of evaluable hit rows). Block 2: functional-category composition of the best strict mobileOG match per positive row (mobileOG-db categories).				
+				
+Block 1 | Positivity by lineage x habitat				
+lineage	category	n	mob_strict_pos	
+gram_negative	environmental	36104	0.568053	
+gram_negative	host_associated	18691	0.683805	
+gram_positive	environmental	10521	0.09961	
+gram_positive	host_associated	16859	0.792633	
+				
+Block 2 | Functional-category composition				
+lineage	category	mob_cat	share	n
+gram_negative	environmental	integration/excision	0.51826	10629
+gram_negative	environmental	phage	0.261154	5356
+gram_negative	environmental	replication/recombination/repair	0.12024	2466
+gram_negative	environmental	transfer	0.076844	1576
+gram_negative	environmental	stability/transfer/defense	0.023502	482
+gram_negative	host_associated	integration/excision	0.705657	9019
+gram_negative	host_associated	transfer	0.139973	1789
+gram_negative	host_associated	replication/recombination/repair	0.067209	859
+gram_negative	host_associated	phage	0.046006	588
+gram_negative	host_associated	stability/transfer/defense	0.041155	526
+gram_positive	environmental	integration/excision	0.692748	726
+gram_positive	environmental	replication/recombination/repair	0.189885	199
+gram_positive	environmental	transfer	0.107824	113
+gram_positive	environmental	phage	0.004771	5
+gram_positive	environmental	stability/transfer/defense	0.004771	5
+gram_positive	host_associated	integration/excision	0.499738	6678
+gram_positive	host_associated	transfer	0.399012	5332
+gram_positive	host_associated	replication/recombination/repair	0.053207	711
+gram_positive	host_associated	stability/transfer/defense	0.04056	542
+gram_positive	host_associated	phage	0.007483	100

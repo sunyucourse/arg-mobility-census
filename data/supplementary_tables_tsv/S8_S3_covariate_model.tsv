@@ -1,0 +1,18 @@
+Table S8 | Covariate model (S3). Block 1: predicted vs observed occupancy folds in the eight pre-registered cells; verdict OUTSIDE = predicted fold outside the observed 95% interval. Block 2: held-out fit of the full logistic model vs depth-only baseline (log-loss, AUC) and a gradient-boosting sensitivity model.							
+							
+Block 1 | Eight pre-registered cells							
+item	pred_count	null_mean	fold_pred	fold_obs	obs_ci_lo	obs_ci_hi	verdict
+MAIN: strat×union×environmental	26443	39492.7	0.6696	0.6353	0.6311	0.6396	OUTSIDE
+parallel: strat×primary×environmental	5377.1	24396.9	0.2204	0.6196	0.6133	0.6259	OUTSIDE
+parallel: effort×union×environmental	26443	36978.9	0.7151	0.6785	0.6734	0.6835	OUTSIDE
+parallel: effort×primary×environmental	5377.1	22084.9	0.2435	0.6845	0.6768	0.6922	OUTSIDE
+ITEM6: GN strat×union×mixed	4756.9	11763.8	0.4044	1.8707	1.8416	1.9016	OUTSIDE
+ITEM6: GN strat×primary×mixed	848.1	7827.2	0.1084	1.9506	1.9116	1.9909	OUTSIDE
+ITEM6: GN effort×union×mixed	4756.9	8823.5	0.5391	2.4941	2.4466	2.5427	OUTSIDE
+ITEM6: GN effort×primary×mixed	848.1	5456.1	0.1554	2.7983	2.7284	2.871	OUTSIDE
+							
+Block 2 | Model vs baseline							
+model	logloss	auc					
+main_logistic_full	0.006227	0.8347					
+baseline_log10_depth_only	0.006007	0.8305					
+SENS_HGBT_tier3	0.01695	0.8159					

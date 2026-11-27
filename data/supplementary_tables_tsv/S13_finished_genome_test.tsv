@@ -1,0 +1,75 @@
+Table S13 | Finished-genome degradation test. Block 1: S2 verdicts restricted to finished genomes (fragmentation excluded by construction). Block 2: label-permutation p values (seed 20261116). Block 3: window x indicator x logical-bound sensitivity on finished genomes (14 configurations). Block 4: mobile-context base rates on finished genomes. Block 5: degradation proxy P1 — share of structured-element-negative hit sites retaining sub-threshold (relaxed mobileOG) mobile signal. Block 6: degradation proxy P2 — best relaxed-mobileOG identity among those sites. Block 7: degradation proxy P3 — per-detector call density in +/-10 kb windows (unique hit sites).									
+									
+Block 1 | S2 verdicts on finished genomes									
+lineage	caliber	n_families	median	ci_lo	ci_hi	n_pos	n_neg	n_zero	binom_p
+gram_negative	delta_site	36	0	0	0.088507	16	4	16	0.011818
+gram_positive	delta_site	32	0.473128	0.223978	0.595755	27	3	2	8e-06
+gram_negative	delta_unit	36	0	0	0.088521	15	5	16	0.041389
+gram_positive	delta_unit	32	0.292287	0.085874	0.432638	25	5	2	0.000325
+									
+Block 2 | Label-permutation p values									
+lineage	caliber	obs_median	perm_addone_p	n_families					
+gram_negative	d_site	0	0.9806	36					
+gram_negative	d_unit	0	0.9839	36					
+gram_positive	d_site	0.473128	0.0002	32					
+gram_positive	d_unit	0.292287	0.0005	32					
+									
+Block 3 | Sensitivity (14 configurations)									
+config	lineage	n_families	median	ci_lo	ci_hi	n_pos	n_neg	n_zero	binom_p
+w5_inc_evaluable	gram_negative	36	0.013168	0	0.122449	19	5	12	0.006611
+w5_inc_evaluable	gram_positive	32	0.369028	0.0875	0.538712	24	5	3	0.000546
+w5_exc_evaluable	gram_negative	36	0.07009	0	0.196558	21	6	9	0.005925
+w5_exc_evaluable	gram_positive	32	0.369028	0.0875	0.538712	24	5	3	0.000546
+w10_inc_evaluable	gram_negative	36	0	0	0.088507	16	4	16	0.011818
+w10_inc_evaluable	gram_positive	32	0.473128	0.223978	0.595755	27	3	2	8e-06
+w10_exc_evaluable	gram_negative	36	0	0	0.094526	17	4	15	0.007197
+w10_exc_evaluable	gram_positive	32	0.473128	0.223978	0.595755	27	3	2	8e-06
+w20_inc_evaluable	gram_negative	36	0	0	0.07606	15	5	16	0.041389
+w20_inc_evaluable	gram_positive	32	0.471679	0.239612	0.508179	26	5	1	0.000192
+w20_exc_evaluable	gram_negative	36	0	0	0.084892	16	5	15	0.026604
+w20_exc_evaluable	gram_positive	32	0.471679	0.239612	0.508179	26	5	1	0.000192
+w10_inc_lowerbound	gram_negative	36	0.003609	0	0.133112	18	5	13	0.010622
+w10_inc_lowerbound	gram_positive	32	0.42114	0.174171	0.62963	27	3	2	8e-06
+w10_inc_upperbound	gram_negative	36	0	0	0.075429	16	4	16	0.011818
+w10_inc_upperbound	gram_positive	32	0.498186	0.225263	0.599074	27	3	2	8e-06
+									
+Block 4 | Base rates on finished genomes									
+key	n_evaluable	n_positive	rate						
+gram_negative	55069	29678	0.538924						
+gram_positive	7318	3077	0.42047						
+other_ambiguous	437	309	0.707094						
+									
+Block 5 | P1 degraded-only share									
+lineage	category	n_structured_negative	n_degraded_only	share	ci_lo	ci_hi			
+gram_negative	environmental	1821	1390	0.7633	0.7432	0.7823			
+gram_negative	host_associated	474	424	0.8945	0.8636	0.919			
+gram_negative	mixed	2050	1841	0.898	0.8842	0.9104			
+gram_negative	no_qualified_genomes	6	5	0.8333	0.4213	0.9633			
+gram_negative	unknown	362	341	0.942	0.9129	0.9616			
+gram_positive	environmental	1598	1305	0.8166	0.7969	0.8348			
+gram_positive	host_associated	574	538	0.9373	0.9144	0.9543			
+gram_positive	mixed	400	327	0.8175	0.7766	0.8522			
+gram_positive	unknown	43	42	0.9767	0.8798	0.9944			
+									
+Block 6 | P2 relaxed-mobileOG identity									
+lineage	category	n	median_pident	q1	q3				
+gram_negative	environmental	1390	65.9	41.2	88.3				
+gram_negative	host_associated	424	78.2	44.2	95.5				
+gram_negative	mixed	1841	58.8	42.5	92.9				
+gram_negative	unknown	341	82.6	54.2	90.5				
+gram_positive	environmental	1305	44.4	37.7	60.4				
+gram_positive	host_associated	538	72.4	48.4	98				
+gram_positive	mixed	327	59.4	42.3	64.9				
+gram_positive	unknown	42	62.5	46.4	81.5				
+									
+Block 7 | P3 per-detector window call density									
+lineage	category	n_sites	ISEScan_per_kb	ISEScan_frac_sites	MobileElementFinder_per_kb	MobileElementFinder_frac_sites	IntegronFinder2_per_kb	IntegronFinder2_frac_sites	
+gram_negative	environmental	2178	0.0126	0.1359	0.0129	0.1171	0.0024	0.05	
+gram_negative	host_associated	771	0.0426	0.3489	0.0456	0.3048	0.0062	0.1258	
+gram_negative	mixed	2923	0.0338	0.2617	0.0449	0.2518	0.005	0.0982	
+gram_negative	no_qualified_genomes	8	0.0179	0.25	0.0179	0.25	0	0	
+gram_negative	unknown	458	0.0093	0.1397	0.012	0.155	0.0003	0.0066	
+gram_positive	environmental	1786	0.0076	0.1036	0.0018	0.0196	0	0.0006	
+gram_positive	host_associated	894	0.0226	0.2573	0.0228	0.2461	0.0001	0.0011	
+gram_positive	mixed	486	0.0156	0.1605	0.0143	0.0864	0.0019	0.0391	
+gram_positive	unknown	69	0.0241	0.3623	0.0076	0.1159	0	0	
