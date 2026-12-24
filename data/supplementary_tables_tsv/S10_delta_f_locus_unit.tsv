@@ -1,0 +1,79 @@
+lineage	family	n_qualified_cells	delta_site	delta_unit	host_pos	host_n	env_pos	env_n	n_host_genera	n_env_genera
+gram_negative	AAC(3)	2	0.4861111111111111	0.42708333333333337	10	10	8	13	6	10
+gram_negative	AAC(6')	2	0.14285714285714285	0.09166666666666662	9	9	23	29	3	13
+gram_negative	ANT(2'')	1	0.0	0.0	4	4	7	7	2	1
+gram_negative	ANT(3'')	1	0.045454545454545414	0.038461538461538436	20	20	42	44	7	26
+gram_negative	ANT(6)	2	0.141025641025641	0.08257575757575752	10	14	6	14	12	6
+gram_negative	APH(3'')	2	0.022727272727272707	0.025000000000000022	9	9	30	31	6	17
+gram_negative	APH(3')	2	-0.013986013986013957	-0.029761904761904823	12	14	12	14	11	6
+gram_negative	APH(6)	2	0.07291666666666669	0.11249999999999999	8	8	41	44	6	24
+gram_negative	ATP-binding cassette (ABC) antibiotic efflux pump	2	0.126348098868761	0.0687365864321241	28	208	27	565	15	23
+gram_negative	CARB beta-lactamase	1	0.8181818181818181	0.44999999999999996	1	1	2	11	1	2
+gram_negative	Erm-like 23S rRNA methyltransferase	2	0.23630952380952386	0.25043650793650796	59	71	11	21	16	11
+gram_negative	FONA beta-lactamase	1	0.0	0.0	0	2	0	1	1	1
+gram_negative	GES beta-lactamase	1	0.0	0.0	1	1	1	1	1	1
+gram_negative	IMP beta-lactamase	1	0.0	0.0	2	2	4	4	1	2
+gram_negative	KPC beta-lactamase	1	0.0	0.0	1	1	3	3	1	2
+gram_negative	MCR phosphoethanolamine transferase	1	-0.05303030303030304	0.0485576923076923	1	4	10	33	2	4
+gram_negative	NDM beta-lactamase	1	0.0	0.0	2	2	1	1	1	1
+gram_negative	OXA beta-lactamase without subfamily	1	0.5860805860805861	0.4249482401656314	5	7	10	78	6	12
+gram_negative	OXA-1-like beta-lactamase	2	0.0	0.0	3	3	5	5	2	5
+gram_negative	OXA-10-like beta-lactamase	1	0.0	0.0	3	3	2	2	1	2
+gram_negative	OXA-114-like beta-lactamase	1	-0.3333333333333333	-0.3333333333333333	0	2	1	3	2	1
+gram_negative	OXA-2-like beta-lactamase	1	0.0	0.0	1	1	4	4	1	3
+gram_negative	TEM beta-lactamase	2	-0.18181818181818182	-0.125	10	14	3	3	9	3
+gram_negative	chloramphenicol acetyltransferase (CAT)	2	0.32121212121212117	0.2974137931034483	12	16	28	66	7	32
+gram_negative	fosC phosphotransferase family	1	0.0	0.0	1	1	3	3	1	2
+gram_negative	fosfomycin thiol transferase	2	-0.375	-0.4345238095238096	1	5	6	12	1	8
+gram_negative	glycopeptide resistance gene cluster;vanR	1	0.0	0.0	0	1	0	1	1	1
+gram_negative	lincosamide nucleotidyltransferase (LNU)	2	-0.26136363636363635	-0.1701388888888889	9	15	6	10	10	6
+gram_negative	macrolide esterase	2	0.18333333333333335	0.10576923076923078	19	21	17	31	13	13
+gram_negative	macrolide phosphotransferase (MPH)	2	0.03749999999999998	-0.041666666666666685	9	10	21	22	4	11
+gram_negative	major facilitator superfamily (MFS) antibiotic efflux pump	2	-0.13336394373141822	-0.09384307941528144	89	398	235	845	50	69
+gram_negative	msr-type ABC-F protein	1	-0.17647058823529416	-0.15000000000000002	14	17	3	3	10	3
+gram_negative	quinolone resistance protein (qnr)	2	0.21243686868686867	0.04452390033053652	1	3	31	115	1	21
+gram_negative	resistance-nodulation-cell division (RND) antibiotic efflux pump	2	0.05964134202848849	-0.009890009019894105	36	396	268	4496	19	84
+gram_negative	rifampin ADP-ribosyltransferase (Arr)	1	0.0	0.0	3	3	2	2	1	2
+gram_negative	small multidrug resistance (SMR) antibiotic efflux pump	2	-0.03397890794401735	0.11259655377302438	5	44	11	101	6	19
+gram_negative	sulfonamide resistant sul	2	0.0	0.0	26	26	119	119	8	61
+gram_negative	tetracycline inactivation enzyme	2	0.3205128205128205	0.3692002442002442	19	19	15	40	7	10
+gram_negative	tetracycline-resistant ribosomal protection protein	2	-0.3638698630136986	-0.3014912234230416	72	174	7	10	48	7
+gram_negative	trimethoprim resistant dihydrofolate reductase dfr	1	0.40740740740740744	0.3555555555555556	11	11	16	27	3	18
+gram_positive	16S rRNA methyltransferase (G1405)	1	0.0	0.0	0	1	0	1	1	1
+gram_positive	AAC(2')	1	0.5	0.5	1	2	0	5	2	1
+gram_positive	AAC(3)	2	0.8885448916408669	0.8214285714285714	4	4	10	91	3	7
+gram_positive	AAC(6')	2	0.5725108225108224	0.5763888888888888	8	11	7	45	6	3
+gram_positive	ANT(3'')	1	0.0	0.0	5	5	2	2	3	2
+gram_positive	ANT(4')	1	0.8333333333333334	0.75	1	1	1	6	1	4
+gram_positive	ANT(6)	2	0.2713866471019809	0.11611186594202905	55	123	2	7	82	4
+gram_positive	ANT(9)	1	1.0	1.0	1	1	0	1	1	1
+gram_positive	APH(2'')	1	-0.6666666666666667	-0.5833333333333333	4	12	1	1	8	1
+gram_positive	APH(3'')	2	0.875	0.7142857142857143	8	8	2	10	2	2
+gram_positive	APH(3')	2	0.19444444444444448	0.20502645502645506	46	60	8	14	37	1
+gram_positive	APH(6)	2	0.8846153846153846	0.803030303030303	15	15	3	14	2	3
+gram_positive	ATP-binding cassette (ABC) antibiotic efflux pump	2	0.1693770325434803	0.1589125705019961	82	535	138	3038	11	18
+gram_positive	Cfr-like 23S rRNA methyltransferase	2	0.0623131501559967	0.057884538250355326	36	191	11	92	109	27
+gram_positive	Erm-like 23S rRNA methyltransferase	2	0.5542973322385087	0.19925959038682836	196	294	18	121	95	18
+gram_positive	Miscellaneous ABC-F subfamily ATP-binding cassette ribosomal protection proteins	2	0.3634920634920635	0.3894230769230769	11	24	12	57	7	4
+gram_positive	TlrA-like 23S rRNA methyltransferase	2	-0.10178571428571428	0.09531573498964802	41	350	2	13	2	7
+gram_positive	Van ligase;glycopeptide resistance gene cluster	2	-0.060064935064935064	-0.08119066605908712	6	31	10	49	26	22
+gram_positive	chloramphenicol acetyltransferase (CAT)	2	0.5619517543859649	0.5589826839826839	11	19	4	43	13	14
+gram_positive	fosfomycin thiol transferase	2	0.14171554252199414	0.1912405274905275	2	13	30	199	8	38
+gram_positive	glycopeptide resistance gene cluster;vanH	2	-0.16666666666666666	-0.11388888888888887	4	15	6	15	13	11
+gram_positive	glycopeptide resistance gene cluster;vanR	2	0.05861219338120414	0.07051646824132138	21	142	263	2656	77	230
+gram_positive	glycopeptide resistance gene cluster;vanS	2	-0.127603974972396	-0.106171679197995	7	29	17	57	20	22
+gram_positive	glycopeptide resistance gene cluster;vanW	1	0.6666666666666666	0.6666666666666666	2	3	0	3	3	1
+gram_positive	glycopeptide resistance gene cluster;vanX	2	-0.023611111111111124	-0.06339699074074076	5	28	21	100	27	41
+gram_positive	glycopeptide resistance gene cluster;vanY	2	0.07500000000000001	0.07500000000000001	4	9	3	10	7	7
+gram_positive	glycopeptide resistance gene cluster;vanZ	2	0.5416666666666666	0.5104166666666667	2	2	6	14	2	9
+gram_positive	lincosamide nucleotidyltransferase (LNU)	2	0.6160951621477937	0.45309200603318256	105	125	7	23	79	9
+gram_positive	lsa-type ABC-F protein	2	0.043179387353469684	0.1276849540287674	20	67	23	133	30	36
+gram_positive	macrolide phosphotransferase (MPH)	2	0.6120650183150182	0.5420454545454545	15	19	8	55	5	13
+gram_positive	major facilitator superfamily (MFS) antibiotic efflux pump	2	0.0674553824180196	0.2971867133917905	119	559	110	864	89	79
+gram_positive	msr-type ABC-F protein	2	0.6032808741268876	0.41634182312984325	167	239	4	26	30	16
+gram_positive	small multidrug resistance (SMR) antibiotic efflux pump	1	0.25	0.25	1	4	0	34	1	1
+gram_positive	streptogramin vat acetyltransferase	2	0.07368421052631577	0.059722222222222204	2	18	2	24	11	11
+gram_positive	streptothricin acetyltransferase (SAT)	2	0.8010504201680673	0.7406746031746032	28	30	4	31	27	2
+gram_positive	sulfonamide resistant sul	1	0.0	0.0	10	10	5	5	5	4
+gram_positive	tetracycline-resistant ribosomal protection protein	2	0.41142296111387455	-0.0903329927722841	390	758	8	55	265	9
+gram_positive	trimethoprim resistant dihydrofolate reductase dfr	2	-0.16792257683215128	-0.05748474446987033	12	56	8	19	22	14
